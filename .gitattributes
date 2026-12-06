@@ -1,0 +1,6 @@
+# 原型页面是生成的可视化产物，不计入语言统计，
+# 否则仓库主语言会被识别成 HTML 而非 JavaScript
+prototypes/*.html linguist-detectable=false
+
+# 设计稿同属文档，不参与代码统计
+*.md linguist-documentation
