@@ -1,0 +1,334 @@
+/* pages/route-detail/index.wxss — 路线详情页 */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--c-bg);
+}
+
+/* ── 头部 ── */
+.header {
+  background: var(--c-card);
+  padding: 28rpx 30rpx 24rpx;
+  border-bottom: 1rpx solid var(--c-line);
+}
+
+.h-title {
+  font-size: 38rpx;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.h-sub {
+  font-size: var(--fs-sm);
+  color: var(--c-text-3);
+  margin-top: 6rpx;
+}
+
+.stats {
+  display: flex;
+  gap: 14rpx;
+  margin-top: 22rpx;
+}
+
+.stat {
+  flex: 1;
+  min-width: 0;
+  background: var(--c-bg);
+  border-radius: var(--r-md);
+  padding: 16rpx 18rpx;
+}
+
+.stat-ring { background: var(--c-node-bg); }
+.stat-ring .stat-num { color: var(--c-node-deep); }
+.stat-bj { background: var(--c-bj-bg); }
+.stat-bj .stat-num { color: var(--c-bj-deep); }
+
+.stat-num {
+  font-size: 44rpx;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.stat-unit {
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+  margin-left: 2rpx;
+  font-weight: 400;
+}
+
+.stat-label {
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+  margin-top: 4rpx;
+}
+
+.src-badge {
+  display: inline-block;
+  margin-top: 18rpx;
+  font-size: var(--fs-xs);
+  padding: 4rpx 16rpx;
+  border-radius: var(--r-pill);
+}
+
+.src-cloud { background: var(--c-bj-bg); color: var(--c-bj-deep); }
+.src-local { background: var(--c-amber-bg); color: var(--c-amber); }
+
+/* ── 地图 ── */
+.map-wrap {
+  padding: 20rpx 24rpx 0;
+}
+
+.map {
+  width: 100%;
+  height: 38vh;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1rpx solid var(--c-line);
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24rpx;
+  padding: 14rpx 8rpx 0;
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+}
+
+.lg-item {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.lg-line {
+  width: 26rpx;
+  height: 8rpx;
+  border-radius: 4rpx;
+}
+
+.lg-ring { background: var(--c-ring); }
+.lg-bj { background: var(--c-bj); }
+
+.lg-dot {
+  width: 14rpx;
+  height: 14rpx;
+  border-radius: 50%;
+  background: var(--c-node);
+}
+
+/* ── 筛选 ── */
+.body {
+  flex: 1;
+  min-height: 0;
+}
+
+.filters {
+  display: flex;
+  gap: 14rpx;
+  padding: 24rpx 24rpx 8rpx;
+}
+
+.f-chip {
+  font-size: var(--fs-sm);
+  padding: 10rpx 26rpx;
+  border-radius: var(--r-pill);
+  border: 1rpx solid var(--c-line);
+  background: var(--c-card);
+  color: var(--c-text-2);
+}
+
+.f-chip.on {
+  background: var(--c-text);
+  color: #FFFFFF;
+  border-color: var(--c-text);
+}
+
+/* ── 分段卡片 ── */
+.seg-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  padding: 16rpx 24rpx 24rpx;
+}
+
+.seg-card {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  background: var(--c-card);
+  border: 1rpx solid var(--c-line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-card);
+  padding: 22rpx 24rpx;
+}
+
+.seg-card.active {
+  border-color: var(--c-node);
+  background: #F7F5FE;
+}
+
+.seq {
+  width: 52rpx;
+  height: 52rpx;
+  border-radius: var(--r-md);
+  background: var(--c-node-bg);
+  color: var(--c-node-deep);
+  font-size: var(--fs-base);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.seg-card.bj .seq {
+  background: var(--c-bj-bg);
+  color: var(--c-bj-deep);
+}
+
+.card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-title {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.todo {
+  font-size: var(--fs-xs);
+  color: var(--c-amber);
+  background: var(--c-amber-bg);
+  border-radius: 8rpx;
+  padding: 2rpx 12rpx;
+  margin-left: 10rpx;
+  font-weight: 400;
+}
+
+.meta {
+  font-size: var(--fs-sm);
+  color: var(--c-text-3);
+  margin-top: 4rpx;
+}
+
+.meta-i { margin-right: 20rpx; }
+
+.chips {
+  margin-top: 10rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8rpx;
+}
+
+.chip {
+  font-size: var(--fs-xs);
+  padding: 2rpx 14rpx;
+  border-radius: var(--r-pill);
+  background: var(--c-bg);
+  color: var(--c-text-2);
+  margin-right: 0;
+}
+
+.chip-ring { background: var(--c-primary-bg); color: var(--c-primary-deep); }
+.chip-bj { background: var(--c-bj-bg); color: var(--c-bj-deep); }
+
+.wp {
+  font-size: var(--fs-xs);
+  padding: 2rpx 14rpx;
+  border-radius: var(--r-pill);
+  background: var(--c-card);
+  color: var(--c-text-3);
+  border: 1rpx dashed var(--c-line);
+}
+
+.km {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.km-num {
+  font-size: 42rpx;
+  font-weight: 700;
+}
+
+.km-unit {
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+  margin-left: 2rpx;
+}
+
+/* ── 页脚 ── */
+.footer {
+  padding: 12rpx 32rpx 40rpx;
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+  line-height: 1.7;
+}
+
+.f-line { margin-bottom: 8rpx; }
+.f-dim { color: var(--c-text-4); }
+
+/* ── 起终点便利性 ── */
+.access-sec {
+  margin: 8rpx 24rpx 48rpx;
+  padding: 26rpx 28rpx;
+  background: var(--c-card);
+  border: 1rpx solid var(--c-line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-card);
+}
+
+.as-title {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--c-text);
+  margin-bottom: 12rpx;
+}
+
+.as-item {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  padding: 14rpx 0;
+  border-bottom: 1rpx solid var(--c-line-2);
+}
+
+.as-item:last-of-type { border-bottom: none; }
+
+.as-name {
+  font-size: var(--fs-base);
+  color: var(--c-text);
+  flex: none;
+  max-width: 34%;
+}
+
+.as-score {
+  font-size: var(--fs-xs);
+  padding: 2rpx 14rpx;
+  border-radius: var(--r-pill);
+  flex: none;
+}
+
+.s3 { color: var(--c-danger); background: var(--c-danger-bg); }
+.s2 { color: var(--c-amber); background: var(--c-amber-bg); }
+.s1 { color: var(--c-primary-deep); background: var(--c-primary-bg); }
+
+.as-note {
+  font-size: var(--fs-sm);
+  color: var(--c-text-2);
+  flex: 1;
+  text-align: right;
+  line-height: 1.5;
+}
+
+.as-dim {
+  margin-top: 16rpx;
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+  line-height: 1.6;
+}

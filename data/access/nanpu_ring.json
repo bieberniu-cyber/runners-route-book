@@ -1,0 +1,62 @@
+{
+ "_comment": "南浦水环 v7（官方全要素 · 滨江垂直离场不打结）；地铁站坐标来自 OSM Overpass 2026-10-15，直线距离 haversine；轮渡按公开轮渡信息记分；评分类比：score3=站点<600m，score2=600-1000m，score1=>1km",
+ "routeId": "nanpu_ring",
+ "default": {
+  "score": 1,
+  "note": "沿线站点"
+ },
+ "nodes": {
+  "n_np_xtb_m": {
+   "score": 3,
+   "note": "2号线世纪公园站 530m / 上海科技馆站 930m（OSM）"
+  },
+  "n_np_xtb_s": {
+   "score": 3,
+   "note": "7号线芳华路站 530m / 龙阳路站（7/18/磁浮）560m（OSM）"
+  },
+  "n_np_wjb_w": {
+   "score": 3,
+   "note": "7号线芳华路站 340m（OSM）"
+  },
+  "n_np_bld_e": {
+   "score": 1,
+   "note": "7号线锦绣路站 1.3km（OSM）"
+  },
+  "n_np_bld_hp": {
+   "score": 1,
+   "note": "白莲泾滨江接入点；7号线杨高南路站2.5km，建议经滨江步道进出（OSM）"
+  },
+  "n_np_bj_nm": {
+   "score": 2,
+   "note": "南码头渡口（轮渡2元）+ 4号线南浦大桥站1.3km（OSM）"
+  },
+  "n_np_bj_npq": {
+   "score": 2,
+   "note": "4号线南浦大桥站 1.0km（OSM）"
+  },
+  "n_np_zjb_w": {
+   "score": 3,
+   "note": "6号线浦电路站 250m（OSM，该站即因浦电路得名）"
+  },
+  "n_np_zjb_jxl": {
+   "score": 2,
+   "note": "2号线上海科技馆站 420m（OSM）；张家浜西段终点/锦绣路×张家浜"
+  },
+  "n_np_jxl_s": {
+   "score": 2,
+   "note": "2号线上海科技馆站 780m（OSM）；锦绣路南段终点（v4锦绣路中段绕路已砍）"
+  },
+  "n_np_hm_e": {
+   "score": 2,
+   "note": "2号线世纪公园站 650m（OSM）"
+  },
+  "n_np_zjb_hk": {
+   "score": 1,
+   "note": "张家浜入黄浦江口；近4号线浦东大道站1.9km/浦电路站2.0km（OSM），建议与滨江段连跑"
+  },
+  "n_np_bj_end": {
+   "score": 1,
+   "note": "滨江·张家浜口南岸；近4号线浦东大道站1.9km（OSM），建议与张家浜河口段连跑"
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "routeId": "nanpu_ring",
+ "routeName": "南浦水环（官方全要素 · 咸塘浜-王家浜-白莲泾-滨江-张家浜）",
+ "routeType": "water_greenway",
+ "isLoop": true,
+ "generatedAt": "2026-12-04T12:19:01",
+ "source": {
+  "gpx": "nanpu_ring_v9.gpx",
+  "trackSource": "OSM way 中心线（河网，含张家浜河口段 w12607007/w12081579）+ 东岸绿道滨江段（共用，s15[10]起）+ 锦绣路/花木路 secondary + 陆家嘴水环张家浜 verified GPX 西段",
+  "method": "anchor-snap + interpolated-placeholder",
+  "officialLengthKm": 2.6,
+  "officialLengthNote": "官方批复（浦环〔2025〕239号，2025-12-31）：南浦水环包含咸塘浜和王家浜两条河道，北接花木路、西接白莲泾，新建岸线长约2.6km；沪浦发改城〔2026〕342号可研批复：南浦水环北起花木路、西至白莲泾，两岸实施长度约5km。东方网（2025-08-22）：南浦水环是'浦东五环'水脉的枢纽连接部分/水系'换乘站'，连接西侧黄浦江滨江、北侧陆家嘴水环张家浜段、南侧世博水环白莲泾段三大滨水区段，2027-06建成。本路线为跑者版官方全要素闭环（用户2026-10-16多次反馈迭代：v1线性/v2两条小河/v3无滨江张家浜/v4张家浜全程/v5汇合处直线+白莲泾打结均废弃）：按'枢纽连接部分'把所有共用段圈入——咸塘浜（1.89km，官方PD20919）+王家浜（0.76km，官方PD20917）+白莲泾支河与干流（6.10km，与世博水环共用的西边界）+黄浦江滨江（2.81km，与东岸绿道共用，白莲泾公园→浦电路渡口）+张家浜（3.59km，与陆家嘴水环共用的北边界，黄浦江口→锦绣路口，全程沿河）+北边界陆上（锦绣路南段/花木路），自测15.69km。用户2026-10-16 20:00指示：'张家浜与黄浦江汇合处的线没有沿着张家浜走，白莲泾公园附近有一个打结点'——v5的1.53km直线改为w12607007+w12081579沿张家浜河道，白莲泾干流接入点从入江口[72]改为滨江接入点[71]接s15步道拐点；用户2026-10-16 20:25指示：'张家浜与黄浦江交汇处又又打结点'——v6到浦电路渡口后折返289m与滨江步道平行靠近，v7改为滨江到s12[1]垂直离场切向张家浜河口；用户2026-10-16 20:36指示：'把黄浦江里那个点删掉，重新连接'——v8白莲泾干流退到岸上[70]（距江心406m）；用户2026-10-16 21:01指示：'还是有啊'——用黄浦江水面多边形（OSM w71118319/w71118583）射线法精判，w12607007[0] (31.21752,121.50590) 在江面内，v9改从岸上点[1] (31.21715,121.50969) 起，全环零江面点",
+  "authoring": "咸塘浜=w11940402[0:28]反（官方镇管PD20919，腾讯POI花木路/牡丹路/樱花路/杜鹃路咸塘浜桥锚定）；王家浜=w12969422[0:31]反（官方镇管PD20917，v6误称'北支西支'）；白莲泾支河=w995446938[19:43]+干流=w42967047[0:71]（与世博水环共用的西边界，世博6河之一；[72]入江口距滨江步道228m且折返打结，取[71]滨江接入点）；黄浦江滨江=东岸绿道n_dg_s15[0:10]反+n_dg_s14/s13反+n_dg_s12[1:4]反（滨江接入点→南码头渡口→南浦大桥→塘桥→滨江·张家浜口南岸s12[1]，与东岸绿道共用；从s15[10]步道拐点起而非s15[12]白莲泾公园节点，消灭384m斜插打结；v7终点为s12[1]垂直离场，不到浦电路渡口，消灭折返打结）；陆上过渡=滨江·张家浜口南岸→张家浜河口219m（垂直过渡，OSM无连续步道，标待勘校）；张家浜河口段=w12607007（1675m，OSM无名canal）+w12081579（267m）沿张家浜河道（v5在此走1.53km直线横穿未沿河）；张家浜西段=w14929096[0:2]引段+陆家嘴水环verified段s_ljz_24~01[0:22]（浦电路→锦绣路×张家浜1.53km）；锦绣路南段=锦绣路南向链idx24→末（412m）；花木路=w1234594819（官方'北接花木路'边界）",
+  "trackTotalKm": 15.69,
+  "detourCorrectionM": 0,
+  "correctedTotalKm": 15.69
+ },
+ "nodes": [
+  {
+   "_id": "n_np_xtb_m",
+   "name": "咸塘浜·花木路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.214,
+    "lon": 121.5419
+   },
+   "snapKm": 0.0,
+   "snapOffsetM": 6.2,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "起点/闭环点；咸塘浜北端（官方'北接花木路'）；近2号线世纪公园站530m；位置=OSM way端点",
+   "access": {
+    "score": 3,
+    "note": "2号线世纪公园站 530m / 上海科技馆站 930m（OSM）"
+   }
+  },
+  {
+   "_id": "n_np_xtb_s",
+   "name": "咸塘浜·南口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1986,
+    "lon": 121.5498
+   },
+   "snapKm": 1.894,
+   "snapOffsetM": 6.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "咸塘浜南端接王家浜；位置=OSM way端点",
+   "access": {
+    "score": 3,
+    "note": "7号线芳华路站 530m / 龙阳路站（7/18/磁浮）560m（OSM）"
+   }
+  },
+  {
+   "_id": "n_np_wjb_w",
+   "name": "王家浜·西口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1964,
+    "lon": 121.5424
+   },
+   "snapKm": 2.656,
+   "snapOffsetM": 2.9,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "王家浜西端（官方镇管 PD20917）接白莲泾支河；位置=OSM way端点",
+   "access": {
+    "score": 3,
+    "note": "7号线芳华路站 340m（OSM）"
+   }
+  },
+  {
+   "_id": "n_np_bld_e",
+   "name": "白莲泾·东北口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1991,
+    "lon": 121.5303
+   },
+   "snapKm": 4.114,
+   "snapOffsetM": 6.8,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾支河终点/干流起点（与世博水环共用）；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "7号线锦绣路站 1.3km（OSM）"
+   }
+  },
+  {
+   "_id": "n_np_bld_hp",
+   "name": "白莲泾·滨江接入点",
+   "type": "bridge",
+   "location": {
+    "lat": 31.19653,
+    "lon": 121.49738
+   },
+   "snapKm": 8.596,
+   "snapOffsetM": 0.5,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾干流终点/滨江步道接入点（岸上，距黄浦江中心线406m）；用户2026-10-16指示'把黄浦江里那个点删掉'——v7位置[71]距江心249m落在江面，v8退到w42967047[70]岸上接入点，加204m过渡至滨江步道s15[10]拐点；位置=OSM way点",
+   "access": {
+    "score": 1,
+    "note": "白莲泾滨江接入点；7号线杨高南路站2.5km，建议经滨江步道进出（OSM）"
+   }
+  },
+  {
+   "_id": "n_np_bj_nm",
+   "name": "滨江·南码头渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.2047,
+    "lon": 121.5019
+   },
+   "snapKm": 9.681,
+   "snapOffsetM": 6.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "黄浦江滨江南段（与东岸绿道共用）；南码头轮渡站；位置=东岸绿道节点",
+   "access": {
+    "score": 2,
+    "note": "南码头渡口（轮渡2元）+ 4号线南浦大桥站1.3km（OSM）"
+   }
+  },
+  {
+   "_id": "n_np_bj_npq",
+   "name": "滨江·南浦大桥",
+   "type": "bridge",
+   "location": {
+    "lat": 31.2065,
+    "lon": 121.5037
+   },
+   "snapKm": 9.987,
+   "snapOffsetM": 5.2,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "黄浦江滨江（与东岸绿道共用）；南浦大桥下；位置=东岸绿道节点",
+   "access": {
+    "score": 2,
+    "note": "4号线南浦大桥站 1.0km（OSM）"
+   }
+  },
+  {
+   "_id": "n_np_bj_end",
+   "name": "滨江·张家浜口南岸",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.21717,
+    "lon": 121.50843
+   },
+   "snapKm": 11.362,
+   "snapOffsetM": 0.6,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "滨江段终点/陆上过渡起点（东岸绿道s12[1]）；用户2026-10-16 20:25指示'张家浜与黄浦江交汇处又又打结点'——v7从s12[1]垂直离开切向张家浜河口，不再折返到浦电路渡口；位置=东岸绿道节点",
+   "access": {
+    "score": 1,
+    "note": "滨江·张家浜口南岸；近4号线浦东大道站1.9km（OSM），建议与张家浜河口段连跑"
+   }
+  },
+  {
+   "_id": "n_np_zjb_hk",
+   "name": "张家浜·黄浦江口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.21715,
+    "lon": 121.50969
+   },
+   "snapKm": 11.482,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "张家浜入黄浦江口岸上起点（OSM w12607007[1]）；用户2026-10-16 21:01'还是有啊'——v7/v8位置w12607007[0] (31.21752,121.50590) 经黄浦江水面多边形射线法判定在江面内（运河中心线延伸入江），v9退到第一个岸上点[1] (31.21715,121.50969)；位置=OSM way点",
+   "access": {
+    "score": 1,
+    "note": "张家浜入黄浦江口；近4号线浦东大道站1.9km/浦电路站2.0km（OSM），建议与滨江段连跑"
+   }
+  },
+  {
+   "_id": "n_np_zjb_w",
+   "name": "张家浜·西口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.22003,
+    "lon": 121.52412
+   },
+   "snapKm": 13.061,
+   "snapOffsetM": 0.4,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "张家浜浦电路（与陆家嘴水环共用的北边界，近6号线浦电路站250m）；v5为(31.22,121.5241)近似值，v6改用w12081579末点=w14929096首点精确坐标；位置=OSM way端点",
+   "access": {
+    "score": 3,
+    "note": "6号线浦电路站 250m（OSM，该站即因浦电路得名）"
+   }
+  },
+  {
+   "_id": "n_np_zjb_jxl",
+   "name": "张家浜·锦绣路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.21816,
+    "lon": 121.53978
+   },
+   "snapKm": 14.714,
+   "snapOffsetM": 0.4,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "张家浜西段终点/锦绣路×张家浜（v4曾继续向东到三八河口，用户指示只要西段）；位置=verified GPX idx22",
+   "access": {
+    "score": 2,
+    "note": "2号线上海科技馆站 420m（OSM）；张家浜西段终点/锦绣路×张家浜"
+   }
+  },
+  {
+   "_id": "n_np_jxl_s",
+   "name": "锦绣路·南段",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.21488,
+    "lon": 121.53772
+   },
+   "snapKm": 15.129,
+   "snapOffsetM": 0.6,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "锦绣路南段终点（近上海科技馆站780m/世纪公园东侧）；v4的'锦绣路中段'绕路已砍；位置=锦绣路 way点",
+   "access": {
+    "score": 2,
+    "note": "2号线上海科技馆站 780m（OSM）；锦绣路南段终点（v4锦绣路中段绕路已砍）"
+   }
+  },
+  {
+   "_id": "n_np_hm_e",
+   "name": "花木路·闭环点",
+   "type": "bridge",
+   "location": {
+    "lat": 31.2132,
+    "lon": 121.5415
+   },
+   "snapKm": 15.605,
+   "snapOffsetM": 4.6,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "花木路东端（近起点，闭环88m）；位置=花木路 way端点",
+   "access": {
+    "score": 2,
+    "note": "2号线世纪公园站 650m（OSM）"
+   }
+  }
+ ],
+ "accessDefault": {
+  "score": 1,
+  "note": "沿线站点"
+ }
+}

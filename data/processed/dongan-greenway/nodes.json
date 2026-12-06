@@ -1,0 +1,470 @@
+{
+ "routeId": "dongan_greenway",
+ "routeName": "东岸绿道（浦东滨江 · 杨浦大桥→闵行区界）",
+ "routeType": "riverside",
+ "isLoop": false,
+ "generatedAt": "2026-12-04T12:18:25",
+ "source": {
+  "gpx": "dongan_greenway_design.gpx",
+  "trackSource": "OSM 东岸绿道 way 缝合（dongan_stitched_clean.json，北段 54 way + 南段 28 way）",
+  "method": "anchor-snap + interpolated-placeholder",
+  "officialLengthKm": 24.0,
+  "officialLengthNote": "官方口径：2017 年底杨浦大桥→徐浦大桥 22km 贯通（经典段）；2023-06 南延伸 2km（徐浦大桥→闵行区界）后总贯通约 24km。本路线 OSM 步道口径 25.41km（2026-10-15 清除 6 处 <200m 假往返支路，原 25.93km）；经典段（→徐浦大桥）OSM 口径约 23.3km。2026-10-14 校准：北段（民生路渡口→杨家渡渡口 7.06km）与路线1 GPS 实测对比 +3.9%（差异正负混杂、不集中于轮渡站，'渡口绕行致差'假说不成立，系步道曲折度差异）；与官方 22km 的 1.8km 差待南段实跑校准",
+  "authoring": "东岸绿道 authoring v2（2026-10-17 事故恢复重建）：config 从 processed 数据反推（节点 anchor=吸附后坐标，二次吸附幂等；段含 geometryOverride 与 processed 几何一致）。原 v1 authoring：OSM way 缝合（北段 54 way + 南段 28 way，按 id 去重 76 条，stitch_dongan.py 贪心缝合+尖刺去除，data/raw/dongan_stitched_clean.json 1166 点 25.41km）。本次恢复同时删除 seq29 占位段（筠溪滨江绿地→闵行区界，长度 0km 仅 1 坐标点，导致小程序 map polyline 渲染报错）。",
+  "trackTotalKm": 25.41,
+  "detourCorrectionM": 0,
+  "correctedTotalKm": 25.41
+ },
+ "nodes": [
+  {
+   "_id": "n_dg_yangpubridge",
+   "name": "杨浦大桥（起点）",
+   "type": "bridge",
+   "location": {
+    "lat": 31.2557,
+    "lon": 121.5446
+   },
+   "snapKm": 0.0,
+   "snapOffsetM": 4.9,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "官方路线北起点（2017 年底贯通的 22km 核心段自杨浦大桥起）。步道起点=歇浦路渡口畔，OSM 东岸绿道 way 链北端",
+   "access": {
+    "score": 2,
+    "note": "杨浦大桥（起点；桥西 12 号线爱国路站方向，待勘校）"
+   }
+  },
+  {
+   "_id": "n_dg_minsheng",
+   "name": "民生路渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.249369,
+    "lon": 121.533318
+   },
+   "snapKm": 1.417,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "黄浦江民生路渡口（OSM ferry_terminal）；民丹线轮渡。与陆家嘴水环路线的「民生路渡口」节点同址（两路线交汇点）；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.24980,121.53310) 在内陆侧、距步道 52m，为真实退界，2026-10-14 校准）",
+   "access": {
+    "score": 1,
+    "note": "民生路渡口（轮渡）"
+   }
+  },
+  {
+   "_id": "n_dg_yuanshenlu",
+   "name": "源深路",
+   "type": "entrance",
+   "location": {
+    "lat": 31.246448,
+    "lon": 121.523524
+   },
+   "snapKm": 2.435,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "源深路滨江端接入口（民生艺术码头南侧）；沿源深路向西北约 882m 即 14 号线源深路站，为北段主要地铁接入口；位置=轨迹最近点（距源深路道路 190m，OSM 2026-10-15）",
+   "access": {
+    "score": 3,
+    "note": "14 号线源深路站（沿源深路约 880m，腾讯 POI 2026-10-15）"
+   }
+  },
+  {
+   "_id": "n_dg_qichangzhan",
+   "name": "其昌栈渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.246627,
+    "lon": 121.514988
+   },
+   "snapKm": 3.279,
+   "snapOffsetM": 0.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "其昌栈轮渡站 + 其昌栈桥（2017 年底建成，主桥 340m，三道抬升跨越渡口与东方路隧道）；二层「浦江之镜」城市客厅；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.24690,121.51500) 在内陆侧、距步道 30m，为真实退界，2026-10-14 校准）",
+   "access": {
+    "score": 1,
+    "note": "其昌栈渡口（轮渡）"
+   }
+  },
+  {
+   "_id": "n_dg_taitongzhan",
+   "name": "泰同栈渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.246078,
+    "lon": 121.501234
+   },
+   "snapKm": 4.764,
+   "snapOffsetM": 8.6,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "泰同栈轮渡站（OSM ferry_terminal）；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.24630,121.50120) 在内陆侧、距步道 25m，为真实退界，2026-10-14 校准）"
+  },
+  {
+   "_id": "n_dg_lujiazui_bend",
+   "name": "东方明珠·陆家嘴弯顶",
+   "type": "landmark",
+   "location": {
+    "lat": 31.2403,
+    "lon": 121.4911
+   },
+   "snapKm": 6.034,
+   "snapOffsetM": 9.3,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "浦江东岸最西处（陆家嘴弯），东方明珠方向；与陆家嘴水环路线「弯顶」节点同址"
+  },
+  {
+   "_id": "n_dg_lujiazuixilu",
+   "name": "陆家嘴西路",
+   "type": "entrance",
+   "location": {
+    "lat": 31.237843,
+    "lon": 121.492512
+   },
+   "snapKm": 6.388,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "陆家嘴西路滨江端接入口（陆家嘴 CBD 滨江岸线）；位置=轨迹最近点（距陆家嘴西路道路 126m，OSM 2026-10-15）"
+  },
+  {
+   "_id": "n_dg_huayuanshiqiao",
+   "name": "花园石桥路",
+   "type": "entrance",
+   "location": {
+    "lat": 31.234889,
+    "lon": 121.4962
+   },
+   "snapKm": 6.877,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "花园石桥路东端接入口（近震旦博物馆一带滨江）；位置=轨迹最近点（距花园石桥路道路 159m，OSM 2026-10-15）"
+  },
+  {
+   "_id": "n_dg_dongchanglu",
+   "name": "东昌路渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.232355,
+    "lon": 121.499007
+   },
+   "snapKm": 7.267,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "东昌路轮渡站（OSM）；望江驿 7 号=东昌滨江绿地；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.23190,121.49860) 在内陆侧、距步道 64m，为真实退界，2026-10-14 校准）",
+   "access": {
+    "score": 1,
+    "note": "东昌路渡口（轮渡）"
+   }
+  },
+  {
+   "_id": "n_dg_puminglu",
+   "name": "浦明路",
+   "type": "entrance",
+   "location": {
+    "lat": 31.229312,
+    "lon": 121.501959
+   },
+   "snapKm": 7.719,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "浦明路沿江段接入口（陆家嘴软件园西侧滨江）；位置=轨迹最近点（距浦明路道路 76m，OSM 2026-10-15）",
+   "access": {
+    "score": 2,
+    "note": "浦明路沿江公交走廊（待核线路）"
+   }
+  },
+  {
+   "_id": "n_dg_yangjiadu",
+   "name": "杨家渡渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.226282,
+    "lon": 121.504459
+   },
+   "snapKm": 8.148,
+   "snapOffsetM": 0.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "杨家渡轮渡站（OSM）；近望江驿 8 号=老白渡滨江绿地（1862 船厂方向，项目记忆标注的最佳日落点）；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.22590,121.50400) 在内陆侧、距步道 61m，为真实退界，2026-10-14 校准）",
+   "access": {
+    "score": 1,
+    "note": "杨家渡渡口（轮渡）"
+   }
+  },
+  {
+   "_id": "n_dg_pudianlu",
+   "name": "浦电路",
+   "type": "entrance",
+   "location": {
+    "lat": 31.219412,
+    "lon": 121.507999
+   },
+   "snapKm": 8.999,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "浦电路东端接入口；位置=轨迹最近点（距浦电路道路 177m，OSM 2026-10-15）"
+  },
+  {
+   "_id": "n_dg_tangqiao",
+   "name": "塘桥渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.215295,
+    "lon": 121.507645
+   },
+   "snapKm": 9.48,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "塘桥轮渡站（OSM）；近望江驿 9 号=中栈滨江绿地；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.21490,121.50710) 在内陆侧、距步道 68m，为真实退界，2026-10-14 校准）",
+   "access": {
+    "score": 1,
+    "note": "塘桥渡口（轮渡）"
+   }
+  },
+  {
+   "_id": "n_dg_nanpubridge",
+   "name": "南浦大桥",
+   "type": "bridge",
+   "location": {
+    "lat": 31.20654,
+    "lon": 121.50367
+   },
+   "snapKm": 10.637,
+   "snapOffsetM": 0.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "步道自浦东侧桥下穿过；Photon 桥位 (31.2075,121.5009) 距步道 284m，锚点按步道穿越点 (31.2065,121.5037) 取，待勘校"
+  },
+  {
+   "_id": "n_dg_nanmatou",
+   "name": "南码头渡口",
+   "type": "ferry",
+   "location": {
+    "lat": 31.204739,
+    "lon": 121.501943
+   },
+   "snapKm": 10.948,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "南码头轮渡站（OSM ferry_terminal）；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.20470,121.50110) 在内陆侧、距步道 80m，为真实退界，2026-10-14 校准）",
+   "access": {
+    "score": 1,
+    "note": "南码头渡口（轮渡）"
+   }
+  },
+  {
+   "_id": "n_dg_bailianjing",
+   "name": "白莲泾公园",
+   "type": "park",
+   "location": {
+    "lat": 31.196292,
+    "lon": 121.495142
+   },
+   "snapKm": 12.13,
+   "snapOffsetM": null,
+   "locMethod": "interpolated",
+   "confidence": "approx",
+   "note": "望江驿 10/11 号所在绿地；OSM/Photon 无坐标，按里程插值（approx，待勘校）；位置按官方望江驿编号间距内插校准（11 号≈12.77/10 号≈11.24，取中点，2026-10-14，approx 待勘校）"
+  },
+  {
+   "_id": "n_dg_gaokexilu",
+   "name": "高科西路",
+   "type": "entrance",
+   "location": {
+    "lat": 31.192276,
+    "lon": 121.490835
+   },
+   "snapKm": 12.759,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "高科西路东端接入口（南浦大桥南侧主干道）；位置=轨迹最近点（距高科西路道路 103m，OSM 2026-10-15）"
+  },
+  {
+   "_id": "n_dg_lupubridge",
+   "name": "卢浦大桥",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1895,
+    "lon": 121.483
+   },
+   "snapKm": 13.705,
+   "snapOffsetM": 13.3,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "步道自浦东侧桥下穿过；Photon 仅索引浦西桥头 (31.1907,121.4766)，浦东落点按世博公园北端河口推定，待勘校"
+  },
+  {
+   "_id": "n_dg_expo_park",
+   "name": "上海世博公园",
+   "type": "park",
+   "location": {
+    "lat": 31.187821,
+    "lon": 121.47508
+   },
+   "snapKm": 14.525,
+   "snapOffsetM": 0.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "OSM leisure=park（lat 31.1873-31.1913，滨江岸边长约 1.2km）；望江驿 12 号所在绿地；锚点取公园南段滨江；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.18760,121.47500) 在内陆侧、距步道 26m，为真实退界，2026-10-14 校准）"
+  },
+  {
+   "_id": "n_dg_houtan",
+   "name": "后滩滨江绿地",
+   "type": "park",
+   "location": {
+    "lat": 31.18243,
+    "lon": 121.465467
+   },
+   "snapKm": 15.736,
+   "snapOffsetM": 0.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "后滩公园滨江段（Photon）；望江驿 13/14 号所在绿地；锚点已改抬至步道穿越点（原 OSM POI 坐标 (31.18280,121.46490) 在内陆侧、距步道 68m，为真实退界，2026-10-14 校准）"
+  },
+  {
+   "_id": "n_dg_yaolonglu",
+   "name": "耀龙路",
+   "type": "entrance",
+   "location": {
+    "lat": 31.175088,
+    "lon": 121.464403
+   },
+   "snapKm": 16.693,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "耀龙路接入口（后滩滨江/前滩分界）；位置=轨迹最近点（距耀龙路道路 147m，OSM 2026-10-15）"
+  },
+  {
+   "_id": "n_dg_yaohua",
+   "name": "耀华滨江绿地",
+   "type": "park",
+   "location": {
+    "lat": 31.167127,
+    "lon": 121.467933
+   },
+   "snapKm": 17.692,
+   "snapOffsetM": null,
+   "locMethod": "interpolated",
+   "confidence": "approx",
+   "note": "望江驿 15/16 号所在绿地；OSM/Photon 无坐标，按里程插值（approx，待勘校）；位置按官方望江驿编号间距内插校准（16 号≈18.24/15 号≈17.20，取中点，2026-10-14，approx 待勘校）"
+  },
+  {
+   "_id": "n_dg_qiantan_friend",
+   "name": "前滩友城公园",
+   "type": "park",
+   "location": {
+    "lat": 31.155355,
+    "lon": 121.463578
+   },
+   "snapKm": 19.385,
+   "snapOffsetM": null,
+   "locMethod": "interpolated",
+   "confidence": "approx",
+   "note": "望江驿 17 号所在绿地；OSM/Photon 无坐标，按里程插值（approx，待勘校）；位置按官方望江驿编号间距内插校准（与重估值 19.28 一致，不变，2026-10-14，approx 待勘校）"
+  },
+  {
+   "_id": "n_dg_qiantan_leisure",
+   "name": "前滩休闲公园",
+   "type": "park",
+   "location": {
+    "lat": 31.1521,
+    "lon": 121.4608
+   },
+   "snapKm": 19.888,
+   "snapOffsetM": 10.8,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "Photon 定位；望江驿 18 号所在绿地"
+  },
+  {
+   "_id": "n_dg_qiantandadao",
+   "name": "前滩大道",
+   "type": "entrance",
+   "location": {
+    "lat": 31.147542,
+    "lon": 121.456293
+   },
+   "snapKm": 20.615,
+   "snapOffsetM": 0.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "前滩大道滨江接入口（前滩滨江主入口道路）；位置=轨迹最近点（距前滩大道道路 18m，OSM 2026-10-15）",
+   "access": {
+    "score": 2,
+    "note": "前滩大道滨江主入口（公交/打车可达）"
+   }
+  },
+  {
+   "_id": "n_dg_manliyi",
+   "name": "鳗鲡嘴滨江绿地",
+   "type": "park",
+   "location": {
+    "lat": 31.140092,
+    "lon": 121.458587
+   },
+   "snapKm": 21.707,
+   "snapOffsetM": null,
+   "locMethod": "interpolated",
+   "confidence": "approx",
+   "note": "望江驿 19/20 号所在绿地（鳗鲡嘴=黄浦江大拐角）；位置按官方望江驿编号间距内插校准（20 号≈22.18/19 号≈21.25，取中点，2026-10-14，approx 待勘校）"
+  },
+  {
+   "_id": "n_dg_sanlin",
+   "name": "三林滨江绿地",
+   "type": "park",
+   "location": {
+    "lat": 31.132394,
+    "lon": 121.467548
+   },
+   "snapKm": 23.102,
+   "snapOffsetM": null,
+   "locMethod": "interpolated",
+   "confidence": "approx",
+   "note": "望江驿 21/22 号所在绿地；位置按官方望江驿编号间距内插校准（21/22 号内插重估 23.13，2026-10-14，approx 待勘校）"
+  },
+  {
+   "_id": "n_dg_xupubridge",
+   "name": "徐浦大桥（经典段终点）",
+   "type": "bridge",
+   "location": {
+    "lat": 31.13083,
+    "lon": 121.46662
+   },
+   "snapKm": 23.34,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "官方 22km 核心段南端；Photon 桥位 (31.1294,121.4645) 距步道 257m，锚点按步道穿越点 (31.1308,121.4666) 取。以南为 2023-06 贯通的南延伸段（徐浦大桥→闵行区界约 2km，望江驿 23/24 号）"
+  },
+  {
+   "_id": "n_dg_junxi",
+   "name": "筠溪滨江绿地",
+   "type": "park",
+   "location": {
+    "lat": 31.113484,
+    "lon": 121.463583
+   },
+   "snapKm": 25.407,
+   "snapOffsetM": null,
+   "locMethod": "interpolated",
+   "confidence": "approx",
+   "note": "望江驿 23/24 号所在绿地（南延伸段）；位置按官方望江驿编号间距内插校准（23/24 号内插重估 25.41，2026-10-14，approx 待勘校）"
+  }
+ ],
+ "accessDefault": {
+  "score": 1,
+  "note": "沿线站点"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "_comment": "花木水环 v10；地铁站坐标来自 OSM Overpass 2026-10-15（bbox 31.15-31.25, 121.52-121.60），直线距离 haversine；评分类比：score3=站点<600m，score2=600-1000m，score1=>1km",
+ "routeId": "huamu_ring",
+ "default": {
+  "score": 1,
+  "note": "沿线站点"
+ },
+ "nodes": {
+  "n_hm_zjb_sbh": {
+   "score": 1,
+   "note": "9号线芳甸路站 1.6km / 2号线花木路站 1.7km（OSM）"
+  },
+  "n_hm_sbh_wjb": {
+   "score": 1,
+   "note": "2号线花木路站 1.8km / 龙阳路站 1.9km（OSM）"
+  },
+  "n_hm_sbh_cyx": {
+   "score": 1,
+   "note": "13号线北中路站 2.1km（OSM）"
+  },
+  "n_hm_cyx_w": {
+   "score": 2,
+   "note": "13号线陈春路站 640m（OSM）"
+  },
+  "n_hm_wm_e": {
+   "score": 2,
+   "note": "7号线芳华路站 740m（OSM）"
+  },
+  "n_hm_wjb_w": {
+   "score": 3,
+   "note": "7号线芳华路站 340m（OSM）"
+  },
+  "n_hm_xtb_s": {
+   "score": 3,
+   "note": "7号线芳华路站 530m / 龙阳路站（7/18/磁浮）560m（OSM）"
+  },
+  "n_hm_xtb_m": {
+   "score": 3,
+   "note": "2号线世纪公园站 530m / 上海科技馆站 930m（OSM）"
+  },
+  "n_hm_jxl_s": {
+   "score": 3,
+   "note": "2号线上海科技馆站 470m（OSM）"
+  },
+  "n_hm_jxl_fd": {
+   "score": 2,
+   "note": "9号线芳甸路站 1.1km（OSM）"
+  },
+  "n_hm_fd_zjb": {
+   "score": 1,
+   "note": "9号线芳甸路站 1.4km（OSM）"
+  }
+ }
+}

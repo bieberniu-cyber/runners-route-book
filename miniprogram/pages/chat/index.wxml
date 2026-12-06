@@ -1,0 +1,102 @@
+<!--pages/chat/index.wxml — 路线助手"路路"（ChatECNU + 地图联动）-->
+<view class="page">
+  <map
+    id="chatmap"
+    class="map"
+    latitude="{{31.19}}"
+    longitude="{{121.55}}"
+    scale="11.5"
+    polyline="{{polylines}}"
+    markers="{{markers}}"
+    include-points="{{includePoints}}"
+    show-compass="{{false}}"
+  ></map>
+  <view wx:if="{{previewLabel}}" class="preview-tip" bindtap="onResetMap">
+    <text class="preview-tip-text">🗺 {{previewLabel}} · 点击恢复全图</text>
+  </view>
+  <view class="focus-bar">
+    <text class="focus-label">当前：{{focusLabel}}</text>
+    <text class="clear" bindtap="onClear">清空对话</text>
+  </view>
+
+  <scroll-view class="msgs" scroll-y scroll-into-view="{{scrollInto}}" scroll-with-animation>
+    <view
+      wx:for="{{messages}}"
+      wx:key="index"
+      id="msg{{index}}"
+      class="msg-row {{item.role === 'user' ? 'me' : ''}}"
+    >
+      <view class="avatar">{{item.role === 'user' ? '我' : '路'}}</view>
+      <view class="bubble">
+        <block wx:for="{{item.parts}}" wx:for-item="seg" wx:key="index">
+          <!-- 段落分隔 -->
+          <view wx:if="{{seg.t === 'gap'}}" class="gap"></view>
+
+          <!-- 标题 -->
+          <view wx:elif="{{seg.t === 'h'}}" class="blk-h h{{seg.level || 3}}">
+            <text class="{{seg.bold ? 'b' : ''}}">{{seg.text}}</text>
+          </view>
+
+          <!-- 有序列表 -->
+          <view wx:elif="{{seg.t === 'li' && seg.ordered}}" class="blk-li">
+            <text class="li-num">{{seg.num}}.</text>
+            <text class="li-body {{seg.bold ? 'b' : ''}} {{seg.code ? 'code' : ''}}">{{seg.text}}</text>
+          </view>
+
+          <!-- 无序列表 -->
+          <view wx:elif="{{seg.t === 'li'}}" class="blk-li">
+            <text class="li-dot">·</text>
+            <text class="li-body {{seg.bold ? 'b' : ''}} {{seg.code ? 'code' : ''}}">{{seg.text}}</text>
+          </view>
+
+          <!-- 引用 -->
+          <view wx:elif="{{seg.t === 'quote'}}" class="blk-quote">
+            <text class="{{seg.bold ? 'b' : ''}}">{{seg.text}}</text>
+          </view>
+
+          <!-- 代码块 -->
+          <view wx:elif="{{seg.t === 'pre'}}" class="blk-pre"><text>{{seg.text}}</text></view>
+
+          <!-- 路线标签 -->
+          <text
+            wx:elif="{{seg.t === 'route'}}"
+            class="chip chip-route"
+            data-kind="route"
+            data-id="{{seg.id}}"
+            catchtap="onChipTap"
+          >🏃 {{seg.label}}</text>
+
+          <!-- 节点标签 -->
+          <text
+            wx:elif="{{seg.t === 'node'}}"
+            class="chip chip-node"
+            data-kind="node"
+            data-id="{{seg.id}}"
+            catchtap="onChipTap"
+          >📍 {{seg.label}}</text>
+
+          <!-- 普通段落（行内，含加粗/代码片段） -->
+          <text wx:else class="seg-text {{seg.bold ? 'b' : ''}} {{seg.code ? 'code' : ''}}">{{seg.text}}</text>
+        </block>
+      </view>
+    </view>
+    <view wx:if="{{sending}}" class="msg-row">
+      <view class="avatar">路</view>
+      <view class="bubble"><text class="seg-text thinking">{{sendingStatus || '路路正在翻路线数据…'}}</text></view>
+    </view>
+    <view style="height:20rpx"></view>
+  </scroll-view>
+
+  <view class="inputbar">
+    <input
+      class="ipt"
+      value="{{input}}"
+      placeholder="问路路：花木水环 14km 怎么跑？"
+      confirm-type="send"
+      bindinput="onInput"
+      bindconfirm="onSend"
+      disabled="{{sending}}"
+    />
+    <view class="send {{sending ? 'dis' : ''}}" bindtap="onSend">发送</view>
+  </view>
+</view>

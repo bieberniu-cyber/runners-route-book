@@ -1,0 +1,117 @@
+[
+ {
+  "id": "poi_np_yinghua",
+  "name": "樱花路咸塘浜桥",
+  "nodeFrom": "n_np_xtb_m",
+  "padKm": 0.3,
+  "themes": [
+   "花季"
+  ],
+  "confidence": "approx",
+  "note": "樱花路跨咸塘浜桥位；花木街道樱花种植段，每年 3-4 月花期；POI 与 OSM 轨迹漂移约 300m，位置待勘校",
+  "source": "腾讯 POI（v6 采集）"
+ },
+ {
+  "id": "poi_np_mudan",
+  "name": "牡丹路咸塘浜桥",
+  "nodeFrom": "n_np_xtb_m",
+  "padKm": 0.4,
+  "themes": [
+   "花季"
+  ],
+  "confidence": "approx",
+  "note": "牡丹路跨咸塘浜桥位；花木街道牡丹种植段，春季花期；POI 与 OSM 轨迹漂移约 300m，位置待勘校",
+  "source": "腾讯 POI（v6 采集）"
+ },
+ {
+  "id": "poi_np_dujuan",
+  "name": "杜鹃路咸塘浜桥",
+  "nodeFrom": "n_np_xtb_s",
+  "padKm": 0.1,
+  "themes": [
+   "花季"
+  ],
+  "confidence": "approx",
+  "note": "杜鹃路跨咸塘浜桥位；花木街道杜鹃种植段，春季花期；POI 与 OSM 轨迹漂移约 300m，位置待勘校",
+  "source": "腾讯 POI（v6 采集）"
+ },
+ {
+  "id": "poi_np_centurypark",
+  "name": "世纪公园（2号门方向）",
+  "nodeFrom": "n_np_xtb_m",
+  "padKm": 0.5,
+  "themes": [
+   "亲子",
+   "地标",
+   "补给"
+  ],
+  "confidence": "verified",
+  "note": "起点近世纪公园，2号门方向约800m；2号线世纪公园站530m",
+  "source": "OSM + 公开游园信息 2026-10-16"
+ },
+ {
+  "id": "poi_np_maglev",
+  "name": "龙阳路站（磁浮+地铁枢纽）",
+  "nodeFrom": "n_np_xtb_s",
+  "padKm": 0.5,
+  "themes": [
+   "地标",
+   "补给"
+  ],
+  "confidence": "verified",
+  "note": "7/18 号线与磁浮列车始发换乘枢纽，距咸塘浜南口约560m；跑后磁浮直达浦东机场",
+  "source": "OSM Overpass 2026-10-15"
+ },
+ {
+  "id": "poi_np_nanmatou",
+  "name": "南码头渡口（轮渡）",
+  "nodeFrom": "n_np_bj_nm",
+  "padKm": 0.0,
+  "themes": [
+   "轮渡",
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "黄浦江滨江南段（与东岸绿道共用）；南码头-塘桥轮渡2元，可体验过江",
+  "source": "OSM + 公开轮渡信息 2026-10-16"
+ },
+ {
+  "id": "poi_np_nanpubridge",
+  "name": "滨江·南浦大桥",
+  "nodeFrom": "n_np_bj_npq",
+  "padKm": 0.0,
+  "themes": [
+   "地标",
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "黄浦江滨江（与东岸绿道共用）；南浦大桥桥下，西向观江",
+  "source": "OSM 2026-10-16"
+ },
+ {
+  "id": "poi_np_binjiang",
+  "name": "黄浦江滨江（白莲泾接入点→张家浜口南岸）",
+  "nodeFrom": "n_np_bj_end",
+  "padKm": 0.0,
+  "themes": [
+   "江景",
+   "日落"
+  ],
+  "confidence": "verified",
+  "note": "官方'连接西侧黄浦江滨江'换乘段，与东岸绿道共用；西向观江，5-9月日落方向；浦电路渡口（轮渡）在段北端约240m，v7不再环行至渡口",
+  "source": "东方网 2025-08-22 + OSM 2026-10-16"
+ },
+ {
+  "id": "poi_np_zjb_pud",
+  "name": "张家浜·浦电路口",
+  "nodeFrom": "n_np_zjb_w",
+  "padKm": 0.0,
+  "themes": [
+   "补给",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "张家浜西口（与陆家嘴水环共用的北边界起点）；近6号线浦电路站250m，可作补给点",
+  "source": "OSM Overpass 2026-10-15"
+ }
+]

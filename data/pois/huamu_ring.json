@@ -1,0 +1,91 @@
+[
+ {
+  "id": "poi_centurypark",
+  "name": "世纪公园（2号门方向）",
+  "nodeFrom": "n_hm_xtb_m",
+  "padKm": 0.8,
+  "themes": [
+   "亲子",
+   "地标",
+   "补给"
+  ],
+  "confidence": "verified",
+  "note": "咸塘浜花木路口近世纪公园，2号门方向约800m（v9北边界走锦绣路+张家浜东段，不贴张家浜故不经2号门本体）；2号线世纪公园站530m",
+  "source": "OSM + 公开游园信息 2026-10-16"
+ },
+ {
+  "id": "poi_kejiguan",
+  "name": "上海科技馆",
+  "nodeFrom": "n_hm_jxl_s",
+  "padKm": 0.5,
+  "themes": [
+   "地标",
+   "亲子"
+  ],
+  "confidence": "verified",
+  "note": "世纪大道2000号，2号线上海科技馆站470m；位于锦绣路南段西侧、张家浜南岸",
+  "source": "OSM Overpass 2026-10-15 + 公开信息"
+ },
+ {
+  "id": "poi_library_east",
+  "name": "上海图书馆东馆",
+  "nodeFrom": "n_hm_xtb_m",
+  "padKm": 1.2,
+  "themes": [
+   "地标",
+   "亲子"
+  ],
+  "confidence": "verified",
+  "note": "合欢路 300 号，2022 年开馆，建筑面积约 11.5 万㎡；近 18 号线迎春路站",
+  "source": "OSM Overpass 2026-10-15 + 公开信息"
+ },
+ {
+  "id": "poi_maglev",
+  "name": "龙阳路站（磁浮+地铁枢纽）",
+  "nodeFrom": "n_hm_xtb_s",
+  "padKm": 0.8,
+  "themes": [
+   "地标",
+   "补给"
+  ],
+  "confidence": "verified",
+  "note": "7/18 号线与磁浮列车始发换乘枢纽；周边商圈可作补给点，跑后磁浮直达浦东机场",
+  "source": "OSM Overpass 2026-10-15"
+ },
+ {
+  "id": "poi_yinghua_qiao",
+  "name": "樱花路咸塘浜桥",
+  "nodeFrom": "n_hm_xtb_m",
+  "padKm": 0.2,
+  "themes": [
+   "花季"
+  ],
+  "confidence": "approx",
+  "note": "樱花路跨咸塘浜桥位；花木街道樱花种植段，每年 3-4 月花期；POI 与 OSM 轨迹漂移约 300m，位置待勘校",
+  "source": "腾讯 POI（v6 采集）"
+ },
+ {
+  "id": "poi_mudan_qiao",
+  "name": "牡丹路咸塘浜桥",
+  "nodeFrom": "n_hm_xtb_m",
+  "padKm": 0.3,
+  "themes": [
+   "花季"
+  ],
+  "confidence": "approx",
+  "note": "牡丹路跨咸塘浜桥位；花木街道牡丹种植段，春季花期；POI 与 OSM 轨迹漂移约 300m，位置待勘校",
+  "source": "腾讯 POI（v6 采集）"
+ },
+ {
+  "id": "poi_dujuan_qiao",
+  "name": "杜鹃路咸塘浜桥",
+  "nodeFrom": "n_hm_xtb_s",
+  "padKm": 0.1,
+  "themes": [
+   "花季"
+  ],
+  "confidence": "approx",
+  "note": "杜鹃路跨咸塘浜桥位；花木街道杜鹃种植段，春季花期；POI 与 OSM 轨迹漂移约 300m，位置待勘校",
+  "source": "腾讯 POI（v6 采集）"
+ }
+]

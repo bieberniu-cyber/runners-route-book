@@ -1,0 +1,2157 @@
+{
+ "routeId": "dongan_greenway",
+ "routeName": "东岸绿道（浦东滨江 · 杨浦大桥→闵行区界）",
+ "routeType": "riverside",
+ "isLoop": false,
+ "generatedAt": "2026-12-04T12:18:25",
+ "segments": [
+  {
+   "_id": "n_dg_s01",
+   "routeId": "dongan_greenway",
+   "seq": 1,
+   "fromNode": "n_dg_yangpubridge",
+   "toNode": "n_dg_minsheng",
+   "lengthKm": 1.413,
+   "lengthDesign": 1.413,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 23,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.544567,
+      31.255733
+     ],
+     [
+      121.544505,
+      31.255703
+     ],
+     [
+      121.544376,
+      31.255864
+     ],
+     [
+      121.544135,
+      31.255533
+     ],
+     [
+      121.544352,
+      31.255339
+     ],
+     [
+      121.544325,
+      31.255203
+     ],
+     [
+      121.543858,
+      31.254738
+     ],
+     [
+      121.543244,
+      31.254539
+     ],
+     [
+      121.543149,
+      31.254055
+     ],
+     [
+      121.542989,
+      31.25396
+     ],
+     [
+      121.542573,
+      31.253971
+     ],
+     [
+      121.54213,
+      31.253513
+     ],
+     [
+      121.541335,
+      31.253202
+     ],
+     [
+      121.541014,
+      31.253377
+     ],
+     [
+      121.54079,
+      31.25337
+     ],
+     [
+      121.53999,
+      31.253096
+     ],
+     [
+      121.538887,
+      31.252354
+     ],
+     [
+      121.5386,
+      31.252286
+     ],
+     [
+      121.53740333333333,
+      31.251641666666668
+     ],
+     [
+      121.53620666666667,
+      31.250997333333334
+     ],
+     [
+      121.53501,
+      31.250353
+     ],
+     [
+      121.533736,
+      31.249869
+     ],
+     [
+      121.533318,
+      31.249369
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s02",
+   "routeId": "dongan_greenway",
+   "seq": 2,
+   "fromNode": "n_dg_minsheng",
+   "toNode": "n_dg_yuanshenlu",
+   "lengthKm": 1.013,
+   "lengthDesign": 1.013,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 15,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.533318,
+      31.249369
+     ],
+     [
+      121.5323935,
+      31.24908
+     ],
+     [
+      121.531469,
+      31.248791
+     ],
+     [
+      121.530685,
+      31.248254
+     ],
+     [
+      121.5295635,
+      31.2479255
+     ],
+     [
+      121.528442,
+      31.247597
+     ],
+     [
+      121.527656,
+      31.247552
+     ],
+     [
+      121.526855,
+      31.247135
+     ],
+     [
+      121.52634,
+      31.246977
+     ],
+     [
+      121.52605,
+      31.246917
+     ],
+     [
+      121.525617,
+      31.246968
+     ],
+     [
+      121.525332,
+      31.246684
+     ],
+     [
+      121.524798,
+      31.246493
+     ],
+     [
+      121.52442,
+      31.246422
+     ],
+     [
+      121.523524,
+      31.246448
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s03",
+   "routeId": "dongan_greenway",
+   "seq": 3,
+   "fromNode": "n_dg_yuanshenlu",
+   "toNode": "n_dg_qichangzhan",
+   "lengthKm": 0.84,
+   "lengthDesign": 0.84,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 12,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.523524,
+      31.246448
+     ],
+     [
+      121.522371,
+      31.246306
+     ],
+     [
+      121.521265,
+      31.246624
+     ],
+     [
+      121.520508,
+      31.246565
+     ],
+     [
+      121.5196195,
+      31.2463635
+     ],
+     [
+      121.518731,
+      31.246162
+     ],
+     [
+      121.518258,
+      31.246437
+     ],
+     [
+      121.517833,
+      31.246505
+     ],
+     [
+      121.516775,
+      31.246507
+     ],
+     [
+      121.515717,
+      31.246509
+     ],
+     [
+      121.515527,
+      31.246628
+     ],
+     [
+      121.514988,
+      31.246627
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s04",
+   "routeId": "dongan_greenway",
+   "seq": 4,
+   "fromNode": "n_dg_qichangzhan",
+   "toNode": "n_dg_taitongzhan",
+   "lengthKm": 1.436,
+   "lengthDesign": 1.436,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 21,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.514988,
+      31.246627
+     ],
+     [
+      121.513814,
+      31.246689
+     ],
+     [
+      121.512945,
+      31.246224
+     ],
+     [
+      121.511959,
+      31.246219500000002
+     ],
+     [
+      121.510973,
+      31.246215
+     ],
+     [
+      121.510937,
+      31.246685
+     ],
+     [
+      121.509826,
+      31.246677
+     ],
+     [
+      121.508715,
+      31.246669
+     ],
+     [
+      121.507604,
+      31.246661
+     ],
+     [
+      121.507247,
+      31.24683
+     ],
+     [
+      121.50646850000001,
+      31.246833
+     ],
+     [
+      121.50569,
+      31.246836
+     ],
+     [
+      121.505757,
+      31.246836
+     ],
+     [
+      121.504796,
+      31.246779
+     ],
+     [
+      121.503889,
+      31.2466105
+     ],
+     [
+      121.502982,
+      31.246442
+     ],
+     [
+      121.502801,
+      31.246204
+     ],
+     [
+      121.502589,
+      31.24616
+     ],
+     [
+      121.501973,
+      31.246187
+     ],
+     [
+      121.501153,
+      31.245923
+     ],
+     [
+      121.501156,
+      31.246039
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s05",
+   "routeId": "dongan_greenway",
+   "seq": 5,
+   "fromNode": "n_dg_taitongzhan",
+   "toNode": "n_dg_lujiazui_bend",
+   "lengthKm": 1.263,
+   "lengthDesign": 1.263,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 15,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.501156,
+      31.246039
+     ],
+     [
+      121.501172,
+      31.245615
+     ],
+     [
+      121.50048,
+      31.245714
+     ],
+     [
+      121.499402,
+      31.2453795
+     ],
+     [
+      121.498324,
+      31.245045
+     ],
+     [
+      121.497557,
+      31.245022
+     ],
+     [
+      121.496377,
+      31.24443
+     ],
+     [
+      121.4954995,
+      31.244124
+     ],
+     [
+      121.494622,
+      31.243818
+     ],
+     [
+      121.494219,
+      31.243501
+     ],
+     [
+      121.493572,
+      31.243242
+     ],
+     [
+      121.492457,
+      31.242398
+     ],
+     [
+      121.491342,
+      31.241554
+     ],
+     [
+      121.491218,
+      31.241344
+     ],
+     [
+      121.491005,
+      31.240281
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s06",
+   "routeId": "dongan_greenway",
+   "seq": 6,
+   "fromNode": "n_dg_lujiazui_bend",
+   "toNode": "n_dg_lujiazuixilu",
+   "lengthKm": 0.348,
+   "lengthDesign": 0.348,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 8,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.491005,
+      31.240281
+     ],
+     [
+      121.491068,
+      31.239908
+     ],
+     [
+      121.491536,
+      31.238881
+     ],
+     [
+      121.491546,
+      31.238415
+     ],
+     [
+      121.491751,
+      31.238054
+     ],
+     [
+      121.492214,
+      31.23789
+     ],
+     [
+      121.492336,
+      31.237737
+     ],
+     [
+      121.492512,
+      31.237843
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s07",
+   "routeId": "dongan_greenway",
+   "seq": 7,
+   "fromNode": "n_dg_lujiazuixilu",
+   "toNode": "n_dg_huayuanshiqiao",
+   "lengthKm": 0.488,
+   "lengthDesign": 0.488,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 7,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.492512,
+      31.237843
+     ],
+     [
+      121.493486,
+      31.236956
+     ],
+     [
+      121.49446,
+      31.236069
+     ],
+     [
+      121.494829,
+      31.235774
+     ],
+     [
+      121.495025,
+      31.235807
+     ],
+     [
+      121.495353,
+      31.235588
+     ],
+     [
+      121.4962,
+      31.234889
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s08",
+   "routeId": "dongan_greenway",
+   "seq": 8,
+   "fromNode": "n_dg_huayuanshiqiao",
+   "toNode": "n_dg_dongchanglu",
+   "lengthKm": 0.387,
+   "lengthDesign": 0.387,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 4,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.4962,
+      31.234889
+     ],
+     [
+      121.497397,
+      31.233902
+     ],
+     [
+      121.498202,
+      31.2331285
+     ],
+     [
+      121.499007,
+      31.232355
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s09",
+   "routeId": "dongan_greenway",
+   "seq": 9,
+   "fromNode": "n_dg_dongchanglu",
+   "toNode": "n_dg_puminglu",
+   "lengthKm": 0.448,
+   "lengthDesign": 0.448,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 8,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.499007,
+      31.232355
+     ],
+     [
+      121.499249,
+      31.232246
+     ],
+     [
+      121.499307,
+      31.231928
+     ],
+     [
+      121.499801,
+      31.23149
+     ],
+     [
+      121.500093,
+      31.231085
+     ],
+     [
+      121.500975,
+      31.230382
+     ],
+     [
+      121.501294,
+      31.229915
+     ],
+     [
+      121.501959,
+      31.229312
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s10",
+   "routeId": "dongan_greenway",
+   "seq": 10,
+   "fromNode": "n_dg_puminglu",
+   "toNode": "n_dg_yangjiadu",
+   "lengthKm": 0.421,
+   "lengthDesign": 0.421,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 7,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.501959,
+      31.229312
+     ],
+     [
+      121.502637,
+      31.228654
+     ],
+     [
+      121.502701,
+      31.228387
+     ],
+     [
+      121.503125,
+      31.227896
+     ],
+     [
+      121.503287,
+      31.227351
+     ],
+     [
+      121.503941,
+      31.226872
+     ],
+     [
+      121.504459,
+      31.226282
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s11",
+   "routeId": "dongan_greenway",
+   "seq": 11,
+   "fromNode": "n_dg_yangjiadu",
+   "toNode": "n_dg_pudianlu",
+   "lengthKm": 0.846,
+   "lengthDesign": 0.846,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 8,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.504459,
+      31.226282
+     ],
+     [
+      121.504723,
+      31.226219
+     ],
+     [
+      121.505521,
+      31.224857999999998
+     ],
+     [
+      121.506319,
+      31.223497
+     ],
+     [
+      121.506329,
+      31.223032
+     ],
+     [
+      121.506866,
+      31.22203
+     ],
+     [
+      121.507403,
+      31.221028
+     ],
+     [
+      121.507999,
+      31.219412
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s12",
+   "routeId": "dongan_greenway",
+   "seq": 12,
+   "fromNode": "n_dg_pudianlu",
+   "toNode": "n_dg_tangqiao",
+   "lengthKm": 0.476,
+   "lengthDesign": 0.476,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 4,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.507999,
+      31.219412
+     ],
+     [
+      121.50843,
+      31.217165
+     ],
+     [
+      121.507939,
+      31.216562
+     ],
+     [
+      121.507645,
+      31.215295
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s13",
+   "routeId": "dongan_greenway",
+   "seq": 13,
+   "fromNode": "n_dg_tangqiao",
+   "toNode": "n_dg_nanpubridge",
+   "lengthKm": 1.146,
+   "lengthDesign": 1.146,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 15,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.507645,
+      31.215295
+     ],
+     [
+      121.507871,
+      31.215082
+     ],
+     [
+      121.507898,
+      31.214886
+     ],
+     [
+      121.507751,
+      31.214574
+     ],
+     [
+      121.507557,
+      31.214253
+     ],
+     [
+      121.507154,
+      31.21421
+     ],
+     [
+      121.506447,
+      31.213145
+     ],
+     [
+      121.506,
+      31.212267
+     ],
+     [
+      121.505782,
+      31.212309
+     ],
+     [
+      121.505147,
+      31.210965
+     ],
+     [
+      121.505253,
+      31.210627
+     ],
+     [
+      121.504885,
+      31.210321
+     ],
+     [
+      121.503889,
+      31.2086
+     ],
+     [
+      121.504355,
+      31.207807
+     ],
+     [
+      121.503671,
+      31.20654
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s14",
+   "routeId": "dongan_greenway",
+   "seq": 14,
+   "fromNode": "n_dg_nanpubridge",
+   "toNode": "n_dg_nanmatou",
+   "lengthKm": 0.305,
+   "lengthDesign": 0.305,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 6,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.503671,
+      31.20654
+     ],
+     [
+      121.503847,
+      31.206
+     ],
+     [
+      121.503736,
+      31.205693
+     ],
+     [
+      121.50290749999999,
+      31.2053495
+     ],
+     [
+      121.502079,
+      31.205006
+     ],
+     [
+      121.501943,
+      31.204739
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s15",
+   "routeId": "dongan_greenway",
+   "seq": 15,
+   "fromNode": "n_dg_nanmatou",
+   "toNode": "n_dg_bailianjing",
+   "lengthKm": 1.173,
+   "lengthDesign": 1.173,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 13,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.501943,
+      31.204739
+     ],
+     [
+      121.502074,
+      31.204422
+     ],
+     [
+      121.502022,
+      31.204245
+     ],
+     [
+      121.500822,
+      31.203436
+     ],
+     [
+      121.50035,
+      31.202927
+     ],
+     [
+      121.499817,
+      31.201748
+     ],
+     [
+      121.499006,
+      31.200841
+     ],
+     [
+      121.498757,
+      31.200074
+     ],
+     [
+      121.49849,
+      31.199659
+     ],
+     [
+      121.497624,
+      31.199016
+     ],
+     [
+      121.497127,
+      31.198371
+     ],
+     [
+      121.49613450000001,
+      31.1973315
+     ],
+     [
+      121.495142,
+      31.196292
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s16",
+   "routeId": "dongan_greenway",
+   "seq": 16,
+   "fromNode": "n_dg_bailianjing",
+   "toNode": "n_dg_gaokexilu",
+   "lengthKm": 0.624,
+   "lengthDesign": 0.624,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 8,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.495142,
+      31.196292
+     ],
+     [
+      121.494897,
+      31.195487
+     ],
+     [
+      121.493987,
+      31.194762
+     ],
+     [
+      121.493724,
+      31.194364
+     ],
+     [
+      121.49286599999999,
+      31.193749
+     ],
+     [
+      121.492008,
+      31.193134
+     ],
+     [
+      121.491436,
+      31.192915
+     ],
+     [
+      121.490835,
+      31.192276
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s17",
+   "routeId": "dongan_greenway",
+   "seq": 17,
+   "fromNode": "n_dg_gaokexilu",
+   "toNode": "n_dg_lupubridge",
+   "lengthKm": 0.924,
+   "lengthDesign": 0.924,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 18,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.490835,
+      31.192276
+     ],
+     [
+      121.490607,
+      31.19231
+     ],
+     [
+      121.490245,
+      31.192537
+     ],
+     [
+      121.489937,
+      31.192556
+     ],
+     [
+      121.489298,
+      31.192244
+     ],
+     [
+      121.48834550000001,
+      31.191913
+     ],
+     [
+      121.487393,
+      31.191582
+     ],
+     [
+      121.487223,
+      31.191578
+     ],
+     [
+      121.487119,
+      31.191703
+     ],
+     [
+      121.486398,
+      31.191472
+     ],
+     [
+      121.486343,
+      31.191227
+     ],
+     [
+      121.486098,
+      31.191057
+     ],
+     [
+      121.485412,
+      31.190796
+     ],
+     [
+      121.485545,
+      31.190401
+     ],
+     [
+      121.485418,
+      31.190199
+     ],
+     [
+      121.485421,
+      31.1899
+     ],
+     [
+      121.484149,
+      31.189852
+     ],
+     [
+      121.48314,
+      31.189489
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s18",
+   "routeId": "dongan_greenway",
+   "seq": 18,
+   "fromNode": "n_dg_lupubridge",
+   "toNode": "n_dg_expo_park",
+   "lengthKm": 0.817,
+   "lengthDesign": 0.817,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 13,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.48314,
+      31.189489
+     ],
+     [
+      121.481857,
+      31.189138
+     ],
+     [
+      121.480905,
+      31.189081
+     ],
+     [
+      121.480616,
+      31.18923
+     ],
+     [
+      121.480292,
+      31.189264
+     ],
+     [
+      121.479546,
+      31.1891305
+     ],
+     [
+      121.4788,
+      31.188997
+     ],
+     [
+      121.478597,
+      31.188914
+     ],
+     [
+      121.478354,
+      31.188602
+     ],
+     [
+      121.477138,
+      31.188122
+     ],
+     [
+      121.4764,
+      31.187970999999997
+     ],
+     [
+      121.475662,
+      31.18782
+     ],
+     [
+      121.47508,
+      31.187821
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s19",
+   "routeId": "dongan_greenway",
+   "seq": 19,
+   "fromNode": "n_dg_expo_park",
+   "toNode": "n_dg_houtan",
+   "lengthKm": 1.198,
+   "lengthDesign": 1.198,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 19,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.47508,
+      31.187821
+     ],
+     [
+      121.4748,
+      31.187935
+     ],
+     [
+      121.474327,
+      31.187953
+     ],
+     [
+      121.473855,
+      31.187722
+     ],
+     [
+      121.473828,
+      31.187498
+     ],
+     [
+      121.472563,
+      31.187176
+     ],
+     [
+      121.471871,
+      31.187349
+     ],
+     [
+      121.471604,
+      31.187245
+     ],
+     [
+      121.471414,
+      31.187054
+     ],
+     [
+      121.47074549999999,
+      31.1868475
+     ],
+     [
+      121.470077,
+      31.186641
+     ],
+     [
+      121.470105,
+      31.186355
+     ],
+     [
+      121.470021,
+      31.186221
+     ],
+     [
+      121.4689405,
+      31.185612
+     ],
+     [
+      121.46786,
+      31.185003
+     ],
+     [
+      121.467275,
+      31.184581
+     ],
+     [
+      121.467108,
+      31.184294
+     ],
+     [
+      121.466046,
+      31.183213
+     ],
+     [
+      121.465467,
+      31.18243
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s20",
+   "routeId": "dongan_greenway",
+   "seq": 20,
+   "fromNode": "n_dg_houtan",
+   "toNode": "n_dg_yaolonglu",
+   "lengthKm": 0.944,
+   "lengthDesign": 0.944,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 12,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.465467,
+      31.18243
+     ],
+     [
+      121.465108,
+      31.181696
+     ],
+     [
+      121.464611,
+      31.18162
+     ],
+     [
+      121.464237,
+      31.181444
+     ],
+     [
+      121.463861,
+      31.180765
+     ],
+     [
+      121.463616,
+      31.179557
+     ],
+     [
+      121.463862,
+      31.179291
+     ],
+     [
+      121.463917,
+      31.178787
+     ],
+     [
+      121.463795,
+      31.178391
+     ],
+     [
+      121.463253,
+      31.177784
+     ],
+     [
+      121.463648,
+      31.175982
+     ],
+     [
+      121.464403,
+      31.175088
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s21",
+   "routeId": "dongan_greenway",
+   "seq": 21,
+   "fromNode": "n_dg_yaolonglu",
+   "toNode": "n_dg_yaohua",
+   "lengthKm": 0.993,
+   "lengthDesign": 0.993,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 12,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.464403,
+      31.175088
+     ],
+     [
+      121.46522150000001,
+      31.1739065
+     ],
+     [
+      121.46604,
+      31.172725
+     ],
+     [
+      121.46655200000001,
+      31.171792500000002
+     ],
+     [
+      121.467064,
+      31.17086
+     ],
+     [
+      121.467198,
+      31.17029
+     ],
+     [
+      121.467169,
+      31.169839
+     ],
+     [
+      121.466752,
+      31.168967
+     ],
+     [
+      121.466725,
+      31.168648
+     ],
+     [
+      121.466942,
+      31.168218
+     ],
+     [
+      121.467702,
+      31.167541
+     ],
+     [
+      121.467933,
+      31.167127
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s22",
+   "routeId": "dongan_greenway",
+   "seq": 22,
+   "fromNode": "n_dg_yaohua",
+   "toNode": "n_dg_qiantan_friend",
+   "lengthKm": 1.675,
+   "lengthDesign": 1.675,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 22,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.467933,
+      31.167127
+     ],
+     [
+      121.468093,
+      31.1662
+     ],
+     [
+      121.46803,
+      31.165625
+     ],
+     [
+      121.468164,
+      31.165371
+     ],
+     [
+      121.468773,
+      31.164802
+     ],
+     [
+      121.468873,
+      31.164519
+     ],
+     [
+      121.468789,
+      31.162077
+     ],
+     [
+      121.468474,
+      31.161629
+     ],
+     [
+      121.467881,
+      31.161453
+     ],
+     [
+      121.467747,
+      31.161324
+     ],
+     [
+      121.468318,
+      31.160812
+     ],
+     [
+      121.46824,
+      31.159895
+     ],
+     [
+      121.467787,
+      31.159161
+     ],
+     [
+      121.467678,
+      31.15853
+     ],
+     [
+      121.466711,
+      31.157923
+     ],
+     [
+      121.466442,
+      31.157235
+     ],
+     [
+      121.465805,
+      31.156594
+     ],
+     [
+      121.465666,
+      31.156598
+     ],
+     [
+      121.465494,
+      31.156989
+     ],
+     [
+      121.465177,
+      31.156938
+     ],
+     [
+      121.4643775,
+      31.1561465
+     ],
+     [
+      121.463578,
+      31.155355
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s23",
+   "routeId": "dongan_greenway",
+   "seq": 23,
+   "fromNode": "n_dg_qiantan_friend",
+   "toNode": "n_dg_qiantan_leisure",
+   "lengthKm": 0.502,
+   "lengthDesign": 0.502,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 6,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.463578,
+      31.155355
+     ],
+     [
+      121.462454,
+      31.154451
+     ],
+     [
+      121.462952,
+      31.153997
+     ],
+     [
+      121.4621235,
+      31.153306999999998
+     ],
+     [
+      121.461295,
+      31.152617
+     ],
+     [
+      121.460913,
+      31.152106
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s24",
+   "routeId": "dongan_greenway",
+   "seq": 24,
+   "fromNode": "n_dg_qiantan_leisure",
+   "toNode": "n_dg_qiantandadao",
+   "lengthKm": 0.72,
+   "lengthDesign": 0.72,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 12,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.460913,
+      31.152106
+     ],
+     [
+      121.460134,
+      31.15176
+     ],
+     [
+      121.460167,
+      31.151386
+     ],
+     [
+      121.459425,
+      31.150662
+     ],
+     [
+      121.458178,
+      31.150232
+     ],
+     [
+      121.457984,
+      31.150088
+     ],
+     [
+      121.457819,
+      31.149911
+     ],
+     [
+      121.457757,
+      31.149581
+     ],
+     [
+      121.457079,
+      31.149035
+     ],
+     [
+      121.456376,
+      31.148062
+     ],
+     [
+      121.456278,
+      31.147863
+     ],
+     [
+      121.456293,
+      31.147542
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s25",
+   "routeId": "dongan_greenway",
+   "seq": 25,
+   "fromNode": "n_dg_qiantandadao",
+   "toNode": "n_dg_manliyi",
+   "lengthKm": 1.073,
+   "lengthDesign": 1.073,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 20,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.456293,
+      31.147542
+     ],
+     [
+      121.456188,
+      31.147202
+     ],
+     [
+      121.456053,
+      31.147394
+     ],
+     [
+      121.455959,
+      31.147352
+     ],
+     [
+      121.456053,
+      31.146778
+     ],
+     [
+      121.455787,
+      31.146614
+     ],
+     [
+      121.455685,
+      31.146414
+     ],
+     [
+      121.455669,
+      31.145683
+     ],
+     [
+      121.456016,
+      31.145225
+     ],
+     [
+      121.456572,
+      31.144955
+     ],
+     [
+      121.456621,
+      31.144494
+     ],
+     [
+      121.457103,
+      31.143776
+     ],
+     [
+      121.456777,
+      31.143381
+     ],
+     [
+      121.45611,
+      31.142996
+     ],
+     [
+      121.457241,
+      31.14171
+     ],
+     [
+      121.457435,
+      31.141317
+     ],
+     [
+      121.457741,
+      31.141103
+     ],
+     [
+      121.457909,
+      31.14082
+     ],
+     [
+      121.458203,
+      31.140683
+     ],
+     [
+      121.458587,
+      31.140092
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s26",
+   "routeId": "dongan_greenway",
+   "seq": 26,
+   "fromNode": "n_dg_manliyi",
+   "toNode": "n_dg_sanlin",
+   "lengthKm": 1.382,
+   "lengthDesign": 1.382,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 24,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.458587,
+      31.140092
+     ],
+     [
+      121.459033,
+      31.139833
+     ],
+     [
+      121.459229,
+      31.139518
+     ],
+     [
+      121.460084,
+      31.139354
+     ],
+     [
+      121.460284,
+      31.139025
+     ],
+     [
+      121.460268,
+      31.138899
+     ],
+     [
+      121.460002,
+      31.138759
+     ],
+     [
+      121.459981,
+      31.138629
+     ],
+     [
+      121.460762,
+      31.137895
+     ],
+     [
+      121.461339,
+      31.137821
+     ],
+     [
+      121.461224,
+      31.137741
+     ],
+     [
+      121.461224,
+      31.13758
+     ],
+     [
+      121.461572,
+      31.137261
+     ],
+     [
+      121.461756,
+      31.137153
+     ],
+     [
+      121.462344,
+      31.137051
+     ],
+     [
+      121.462475,
+      31.136715
+     ],
+     [
+      121.462373,
+      31.136362
+     ],
+     [
+      121.463121,
+      31.135519
+     ],
+     [
+      121.463487,
+      31.13537
+     ],
+     [
+      121.464326,
+      31.135518
+     ],
+     [
+      121.46533733333334,
+      31.134644666666667
+     ],
+     [
+      121.46634866666666,
+      31.133771333333335
+     ],
+     [
+      121.46736,
+      31.132898
+     ],
+     [
+      121.467548,
+      31.132394
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s27",
+   "routeId": "dongan_greenway",
+   "seq": 27,
+   "fromNode": "n_dg_sanlin",
+   "toNode": "n_dg_xupubridge",
+   "lengthKm": 0.236,
+   "lengthDesign": 0.236,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 4,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.467548,
+      31.132394
+     ],
+     [
+      121.466923,
+      31.132089
+     ],
+     [
+      121.466302,
+      31.131476
+     ],
+     [
+      121.46662,
+      31.13083
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  },
+  {
+   "_id": "n_dg_s28",
+   "routeId": "dongan_greenway",
+   "seq": 28,
+   "fromNode": "n_dg_xupubridge",
+   "toNode": "n_dg_junxi",
+   "lengthKm": 2.052,
+   "lengthDesign": 2.052,
+   "lengthSource": "design_v2_osm",
+   "durationSec": null,
+   "movingSec": null,
+   "avgPaceSecPerKm": null,
+   "pauseSec": null,
+   "pointCount": 19,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.46662,
+      31.13083
+     ],
+     [
+      121.466871,
+      31.130629
+     ],
+     [
+      121.467273,
+      31.129937
+     ],
+     [
+      121.4673,
+      31.129489
+     ],
+     [
+      121.4677165,
+      31.128017999999997
+     ],
+     [
+      121.468133,
+      31.126547
+     ],
+     [
+      121.468259,
+      31.124779
+     ],
+     [
+      121.468105,
+      31.123359
+     ],
+     [
+      121.467824,
+      31.121888
+     ],
+     [
+      121.467495,
+      31.120947
+     ],
+     [
+      121.467524,
+      31.120741
+     ],
+     [
+      121.467306,
+      31.120019
+     ],
+     [
+      121.467372,
+      31.119821
+     ],
+     [
+      121.4668365,
+      31.1185415
+     ],
+     [
+      121.466301,
+      31.117262
+     ],
+     [
+      121.465697,
+      31.11676
+     ],
+     [
+      121.46499233333334,
+      31.115668
+     ],
+     [
+      121.46428766666666,
+      31.114576
+     ],
+     [
+      121.463583,
+      31.113484
+     ]
+    ]
+   },
+   "attributes": {
+    "waterway": "黄浦江",
+    "inOfficialRing": true,
+    "waypoints": [],
+    "note": "东岸滨江绿道（漫步/跑步/骑行三道贯通）"
+   }
+  }
+ ]
+}

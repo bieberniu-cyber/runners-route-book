@@ -1,0 +1,78 @@
+<!--pages/index/index.wxml — 首页：路线列表 + 规划器入口-->
+<view class="page">
+  <view class="hero">
+    <view class="hero-title">跑者路书</view>
+    <view class="hero-sub">按目标跑量组合分段 · 主题寻踪途经点</view>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">加载中…</view>
+
+  <view wx:else class="list">
+    <view class="sec-title">可跑路线</view>    <view
+      wx:for="{{routes}}"
+      wx:key="routeId"
+      class="route-card"
+      data-id="{{item.routeId}}"
+      bindtap="onRouteTap"
+    >
+      <view class="rc-head">
+        <text class="rc-name">{{item.name}}</text>
+        <view class="rc-type">{{item.typeLabel}}</view>
+      </view>
+      <view class="rc-stats">
+        <view class="rc-stat">
+          <view class="rc-num">{{item.totalKm}}<text class="rc-unit">km</text></view>
+          <view class="rc-label">总里程</view>
+        </view>
+        <view class="rc-stat" wx:if="{{item.ringKm > 0}}">
+          <view class="rc-num rc-ring">{{item.ringKm}}<text class="rc-unit">km</text></view>
+          <view class="rc-label">{{item.ringLabel}}</view>
+        </view>
+        <view class="rc-stat" wx:if="{{item.otherKm > 0}}">
+          <view class="rc-num rc-bj">{{item.otherKm}}<text class="rc-unit">km</text></view>
+          <view class="rc-label">{{item.otherLabel}}</view>
+        </view>
+        <view class="rc-stat">
+          <view class="rc-num">{{item.segCount}}</view>
+          <view class="rc-label">分段</view>
+        </view>
+      </view>
+      <view class="rc-foot">
+        <text>{{item.isLoop ? '闭环' : '点对点'}} · {{item.startNodeName}}出发</text>
+        <text class="rc-go">详情 →</text>
+        <text class="rc-plan" catchtap="onPlannerTap" data-id="{{item.routeId}}">规划</text>
+      </view>
+    </view>
+
+    <view class="sec-title">工具</view>
+
+    <view class="planner-entry" bindtap="onPlannerTap">
+      <view class="pe-icon">🎯</view>
+      <view class="pe-body">
+        <view class="pe-title">按目标距离规划</view>
+        <view class="pe-sub">输入想跑的公里数，自动组合连续分段；支持夜景/日落/花季等主题寻踪</view>
+      </view>
+      <view class="pe-go">›</view>
+    </view>
+
+    <view class="planner-entry" bindtap="onChatTap">
+      <view class="pe-icon">💬</view>
+      <view class="pe-body">
+        <view class="pe-title">路线助手 · 路路</view>
+        <view class="pe-sub">懂五条路线每个节点的 AI 助手：问怎么跑、缺口在哪、POI 位置，边聊边看地图</view>
+      </view>
+      <view class="pe-go">›</view>
+    </view>
+
+    <view class="planner-entry" bindtap="onCrossTap">
+      <view class="pe-icon">🧭</view>
+      <view class="pe-body">
+        <view class="pe-title">跨路线导航</view>
+        <view class="pe-sub">从任意地点出发跑到另一条路线：推荐多个入口节点 + 步行/跑步距离预测</view>
+      </view>
+      <view class="pe-go">›</view>
+    </view>
+
+    <view class="foot-dim">跑者路书 · 数据来自勘路实测与公开信源</view>
+  </view>
+</view>

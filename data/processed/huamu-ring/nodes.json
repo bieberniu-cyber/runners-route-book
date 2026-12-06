@@ -1,0 +1,222 @@
+{
+ "routeId": "huamu_ring",
+ "routeName": "花木水环（官方口径闭环 · 三八河-川杨河-咸塘浜-王家浜）",
+ "routeType": "water_greenway",
+ "isLoop": true,
+ "generatedAt": "2026-10-16T18:11:34",
+ "source": {
+  "gpx": "huamu_ring_v10.gpx",
+  "trackSource": "OSM way 中心线（河网）+ OSM 锦绣路/芳甸路 secondary + 上海绿道 footway",
+  "method": "anchor-snap + interpolated-placeholder",
+  "officialLengthKm": 7.6,
+  "officialLengthNote": "官方批复（浦环〔2025〕239号 / 浦绿容〔2026〕64号 / 沪浦发改城〔2026〕330号，三方一致）：花木水环=三八河，北起张家浜、南至川杨河，长约5.0km；南浦水环=咸塘浜+王家浜，北接花木路、西接白莲泾，长约2.6km；两环合计7.6km。本路线为跑者版官方口径闭环（用户2026-10-16多次反馈迭代至v10）：张家浜·三八河口起，三八河全程（自测5.04km≈官方5.0km）+川杨河真河3.0km+白莲泾支河2.0km+王家浜0.76km+咸塘浜1.89km+北边界（上海绿道→锦绣路→芳甸路→张家浜东段）4.0km闭环，自测17.14km。不走张家浜西段（v7曾借西段闭环至浦电路站旁并穿公园，用户反馈后去除）；北边界末端按用户指定'先从锦绣路转进芳甸路，然后走张家浜'（v9的锦绣路北段+柳衫路V形绕路已废弃）",
+  "authoring": "三八河=w34748158+w14611091+w14611083+w422771398+w334684158（自测5.04km≈官方5.0km验证）；川杨河=w869135480[12:16]反（真河）；无名河=w42967124；白莲泾支河=w995446938[0:18]；王家浜=w12969422[0:31]（官方镇管PD20917）；咸塘浜=w11940402[0:28]（官方镇管PD20919，腾讯POI四桥锚定）；北边界（用户钦定'锦绣路转芳甸路再走张家浜'）=上海绿道w769608417+w621922948+w769608411（官方footway）→锦绣路secondary链w1066735042/w1066735041/w1336867581/w1336867588/w160163169/w160163187/w1322066945/w1103350238（到锦绣路×芳甸路31.2247,121.5553）→芳甸路w1267906902（324m，经水环'芳甸路·张家浜'点，接缝73m）→张家浜东段w11308858[2:6]。全部接缝≤128m，闭环0m，零硬缝；所有节点均在路边/河边，无公园内节点",
+  "trackTotalKm": 17.14,
+  "detourCorrectionM": 0,
+  "correctedTotalKm": 17.14
+ },
+ "nodes": [
+  {
+   "_id": "n_hm_zjb_sbh",
+   "name": "张家浜·三八河口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.2268,
+    "lon": 121.5679
+   },
+   "snapKm": 0.0,
+   "snapOffsetM": 4.2,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "起点/闭环点；张家浜东端/三八河起点/洋泾港分界；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "9号线芳甸路站 1.6km / 2号线花木路站 1.7km（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_sbh_wjb",
+   "name": "三八河·王家浜口",
+   "type": "entrance",
+   "location": {
+    "lat": 31.2033,
+    "lon": 121.5738
+   },
+   "snapKm": 2.798,
+   "snapOffsetM": 2.2,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "三八河中段接入口；OSM 有名「王家浜」在此接三八河（该段不在本环，疑似错标）；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "2号线花木路站 1.8km / 龙阳路站 1.9km（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_sbh_cyx",
+   "name": "三八河·川杨河口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1845,
+    "lon": 121.5791
+   },
+   "snapKm": 5.033,
+   "snapOffsetM": 3.5,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "三八河最南端入川杨河；官方口径「南至川杨河」；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "13号线北中路站 2.1km（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_cyx_w",
+   "name": "川杨河·西口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1784,
+    "lon": 121.547
+   },
+   "snapKm": 8.169,
+   "snapOffsetM": 6.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "川杨河折向西南的连接口（接无名支河）；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "13号线陈春路站 640m（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_wm_e",
+   "name": "西南河网·东口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1887,
+    "lon": 121.545
+   },
+   "snapKm": 9.339,
+   "snapOffsetM": 0.7,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "w42967124/w995446938 两河交汇；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "7号线芳华路站 740m（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_wjb_w",
+   "name": "王家浜·西口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1964,
+    "lon": 121.5424
+   },
+   "snapKm": 10.254,
+   "snapOffsetM": 2.9,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "王家浜西端（官方镇管 PD20917）接白莲泾支河；位置=OSM way端点",
+   "access": {
+    "score": 3,
+    "note": "7号线芳华路站 340m（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_xtb_s",
+   "name": "咸塘浜·南口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1986,
+    "lon": 121.5498
+   },
+   "snapKm": 11.017,
+   "snapOffsetM": 6.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "咸塘浜南端接王家浜；位置=OSM way端点",
+   "access": {
+    "score": 3,
+    "note": "7号线芳华路站 530m / 龙阳路站（7/18/磁浮）560m（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_xtb_m",
+   "name": "咸塘浜·花木路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.214,
+    "lon": 121.5419
+   },
+   "snapKm": 12.911,
+   "snapOffsetM": 6.2,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "咸塘浜北段顶（近花木路咸塘浜桥 POI 31.2108,121.5464，差约350m待勘校）；近2号线世纪公园站530m/世纪公园2号门方向约800m；位置=OSM way端点",
+   "access": {
+    "score": 3,
+    "note": "2号线世纪公园站 530m / 上海科技馆站 930m（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_jxl_s",
+   "name": "锦绣路·南段",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.2177,
+    "lon": 121.5397
+   },
+   "snapKm": 13.781,
+   "snapOffsetM": 3.5,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "上海绿道终点/锦绣路起点（近2号线上海科技馆站470m）；位置=锦绣路 way点（路边，非公园内）",
+   "access": {
+    "score": 3,
+    "note": "2号线上海科技馆站 470m（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_jxl_fd",
+   "name": "锦绣路·芳甸路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.2247,
+    "lon": 121.5553
+   },
+   "snapKm": 15.532,
+   "snapOffsetM": 3.4,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "锦绣路北端转芳甸路处；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "9号线芳甸路站 1.1km（OSM）"
+   }
+  },
+  {
+   "_id": "n_hm_fd_zjb",
+   "name": "芳甸路·张家浜口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.2219,
+    "lon": 121.556
+   },
+   "snapKm": 15.856,
+   "snapOffsetM": 5.7,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "芳甸路终点接张家浜东段（接缝73m）；近陆家嘴水环'芳甸路·张家浜'节点；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "9号线芳甸路站 1.4km（OSM）"
+   }
+  }
+ ],
+ "accessDefault": {
+  "score": 1,
+  "note": "沿线站点"
+ }
+}

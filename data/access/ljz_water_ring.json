@@ -1,0 +1,26 @@
+{
+ "_comment": "起终点便利性评分（依据节点备注/方案文档记载的轨道交通与门户信息，不臆造）。score: 3=地铁口 2=公园大门 1=轮渡/环线可达",
+ "routeId": "ljz_water_ring",
+ "default": {
+  "score": 1,
+  "note": "沿线站点"
+ },
+ "nodes": {
+  "n_ljz_fangdianlu": {
+   "score": 3,
+   "note": "9号线芳甸路站"
+  },
+  "n_ljz_zhangyanglu": {
+   "score": 3,
+   "note": "6号线北洋泾路站"
+  },
+  "n_ljz_centurypark2": {
+   "score": 2,
+   "note": "世纪公园二号门（花木路）"
+  },
+  "n_ljz_minsheng_ferry": {
+   "score": 1,
+   "note": "民生路渡口（轮渡）"
+  }
+ }
+}

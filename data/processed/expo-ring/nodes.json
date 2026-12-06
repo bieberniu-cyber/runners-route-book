@@ -1,0 +1,420 @@
+{
+ "routeId": "expo_ring",
+ "routeName": "世博水环（官方六河链 · 白莲泾-大寨河-北界河-人民江-陈春港-三林塘港-小黄浦）",
+ "routeType": "water_greenway",
+ "isLoop": true,
+ "generatedAt": "2026-12-04T12:19:02",
+ "source": {
+  "gpx": "expo_ring_v5.gpx",
+  "trackSource": "OSM way 中心线（expo_ways/pudong_waterways_all/sanlin_ways/qiantan_ways/corr_all）+ 康花路走廊（北界河，w101071126+w101071132）+ 陈春港水面中心线（w1118380541 多边形切片）+ 东岸绿道滨江段（共用）",
+  "method": "anchor-snap + interpolated-placeholder",
+  "officialLengthKm": 22.3,
+  "officialLengthNote": "官方批复（浦环〔2025〕108号二期 + 浦环〔2025〕13号一期）：世博水环全线自西向东顺时针经过白莲泾、大寨河、北界河、人民江、三林塘港、小黄浦6条河道，共计22.3公里，与黄浦江衔接成'O'字环形；涉及周家渡、南码头路、花木、东明路、北蔡、三林、康桥7个街镇，辐射约160万人口。一期（浦环〔2025〕13号，2025-06开工/2026-12建成，水线约10.3km）：白莲泾段(白莲泾园桥-锦绣路)、大寨河段(陈春路-高青路)、三林塘港及人民江段(云台路-锦绣路)、小黄浦段；区段四'前滩大道-黄浦江(友城公园)'。二期（浦环〔2025〕108号，2025-09开工/2027-06建成，水线约12.0km）：白莲泾段(东明路-南码头路、浦三路-东方丰甸苑、锦绣路-陈春路)3.1km、大寨河段(高青路-锦绣路)3.6km、三林塘港段(云台路-涵林路)4.1km、小黄浦段(华夏西路-前滩大道)1.2km；新建水中桥28处（白莲泾5/大寨河10/北界河2-康安路两侧/三林塘港8/小黄浦3）。北界河专题（浦生态基建〔2026〕19号）：北界河为规划支级河道，建设范围西起康意路、东至现状北界河，开挖疏拓231m，位于康桥镇与北蔡镇交界处。本路线为跑者版官方O字环闭环31.53km。v1→v5演进：v1(线性11.45km)→v2(线性11.25km)→v3(32.23km闭环)→v4(29.69km闭环，内陆链误用橙河w42967254+三林北港w42967272，用户2026-10-17反馈'走的是北界河和人民江')→v5(官方六河链重建；用户2026-10-19再反馈'这一段没有沿河'：北界河初版臆造Z形折向北(陆地)、人民江只走西臂，v5.1改沿康花路走廊至人民江东端、人民江完整走行——官方路线图结点处橙色之字形即人民江'<'字全貌)。六河链22.96km vs 官方22.3km（+2.9%）：白莲泾8.02+大寨河3.02+北界河1.52+人民江1.20+陈春港0.61+三林塘港4.85+小黄浦江南段3.75",
+  "authoring": "上岸过渡=滨江步道s15[10]→白莲泾入江口岸上点204m；白莲泾干流=w42967047[0:70]反两段（有名）；白莲泾支河=w995446938反两段（无名，官方白莲泾段锦绣路-陈春路方向）；白莲泾东北段=w42967124反（无名，官方白莲泾段上游）；大寨河=w42967153[0:19]反两段（v4误标'小黄浦干流'；华夏西路穿越点处OSM way稀疏已插入轨迹）；北界河=沿康花路走廊（OSM w101071126+w101071132，大寨河正南端向西南穿康安路、康意路直达康花河/人民江东端，全长1524m vs 官方反推1576m，-3%）三段，全程待勘校（规划支级河道，OSM未采、卫星图无现状水道，2026年浦生态基建〔2026〕19号开挖疏拓231m）；人民江东臂=w399460637反（无名drain，东端→三岔口486m）；人民江西臂=w399460636反（有名，三岔口→锦绣路顶点→陈春港口712m）——人民江完整走行1.198km，官方路线图结点处橙色之字形即此'<'字全貌；陈春港=w1118380541水面东条中心线cl[34:59]反（=OSM陈村港w219367323北段，官方名'陈春港(三林塘港-人民江)'）；三林塘港=w141889594[8:17]正(颈部→中段)+w42967346正(中段→南口)；陆上缺口2=三林塘港南口→小黄浦三林起点1.12km（待勘校）；小黄浦江南段=w831205508正（3.75km）；陆上缺口3=小黄浦口→滨江S22[12]0.38km（待勘校）；滨江=东岸n_dg_s22[0:12]反+s21~s16反+s15[10:12]反（共用）。闭环0m，接缝除人民江→陈春港22m、陈春港→三林塘港20m外均0m",
+  "trackTotalKm": 31.53,
+  "detourCorrectionM": 0,
+  "correctedTotalKm": 31.53
+ },
+ "nodes": [
+  {
+   "_id": "n_ex_bj_pud",
+   "name": "滨江·白莲泾口步道",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.19837,
+    "lon": 121.49713
+   },
+   "snapKm": 0.0,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "起点/闭环点；黄浦江滨江步道拐点（东岸绿道s15[10]，与南浦水环滨江段同点位）；官方'黄浦江与白莲泾交汇处将建架空人行景观桥连接滨江步道和世博水环步道'，信号塔改造为地标；位置=东岸绿道节点",
+   "access": {
+    "score": 1,
+    "note": "滨江步道节点；近6号线华丰路站(在建)729m/南码头渡口（轮渡2元）（OSM），建议与滨江连跑"
+   }
+  },
+  {
+   "_id": "n_ex_bld_hp",
+   "name": "白莲泾·入江口（岸上）",
+   "type": "bridge",
+   "location": {
+    "lat": 31.19653,
+    "lon": 121.49738
+   },
+   "snapKm": 0.206,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾入黄浦江口岸上点（OSM w42967047[70]）；白莲泾泵闸在此；v1位置[72]距江心0m在江面内，v2起退到岸上；位置=OSM way点",
+   "access": {
+    "score": 1,
+    "note": "白莲泾入江口；近6号线华丰路站(在建)557m/7号线杨高南路站2.6km（OSM）；建议经黄浦江滨江/东岸绿道进出"
+   }
+  },
+  {
+   "_id": "n_ex_bld_mid",
+   "name": "白莲泾·中段",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.1912,
+    "lon": 121.5103
+   },
+   "snapKm": 2.299,
+   "snapOffsetM": 3.4,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾中段插值节点（OSM w42967047[35]）；官方八景'莲溪公园'方向；位置=OSM way 点",
+   "access": {
+    "score": 2,
+    "note": "7号线高科西路站572m/临沂新村站579m（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_bld_e",
+   "name": "白莲泾·东北口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1991,
+    "lon": 121.5303
+   },
+   "snapKm": 4.688,
+   "snapOffsetM": 6.8,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾干流东北端（接支河，接缝0m）；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "7号线锦绣路站1.16km（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_bld_de",
+   "name": "白莲泾支河·中段",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.199985,
+    "lon": 121.540048
+   },
+   "snapKm": 5.629,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾支河中段插值节点（OSM w995446938[31]）；官方白莲泾段(锦绣路-陈春路)方向；位置=OSM way 点",
+   "access": {
+    "score": 2,
+    "note": "7号线芳华路站752m（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_bld_sw",
+   "name": "白莲泾·西南河网口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1887,
+    "lon": 121.545
+   },
+   "snapKm": 7.061,
+   "snapOffsetM": 0.7,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾支河/东北段(w42967124)/川杨河支河交汇（接缝0m）；官方白莲泾段上游终点方向；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "7号线芳华路站741m/北蔡站774m/锦绣路站897m（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_dzh_n",
+   "name": "大寨河·北口（近陈春路）",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1784,
+    "lon": 121.547
+   },
+   "snapKm": 8.231,
+   "snapOffsetM": 6.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "白莲泾东北段南端/大寨河北端（接缝0m）；近陈春路（官方大寨河段陈春路-高青路北界）；v4误标'无名河·川杨河×小黄浦'已正名；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "13号线北蔡站425m/陈春路站672m（OSM）；白莲泾-川杨河-大寨河三河交汇（川杨杉影）"
+   }
+  },
+  {
+   "_id": "n_ex_dzh_gql",
+   "name": "大寨河·高青路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.16954,
+    "lon": 121.54905
+   },
+   "snapKm": 9.226,
+   "snapOffsetM": 6.6,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "大寨河×高青路（官方一期/二期大寨河段分界：陈春路-高青路 | 高青路-锦绣路）；位置=OSM way点(idx9)",
+   "access": {
+    "score": 2,
+    "note": "13号线陈春路站946m（OSM）；大寨河一期/二期实施段分界"
+   }
+  },
+  {
+   "_id": "n_ex_dzh_hxr",
+   "name": "大寨河·华夏西路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.16465,
+    "lon": 121.5506
+   },
+   "snapKm": 9.797,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "大寨河×华夏西路（穿越点已插入轨迹）；v4此节点误属'小黄浦·华夏西路-三林塘港'段；位置=道路穿越点",
+   "access": {
+    "score": 1,
+    "note": "13号线康恒路站921m/陈春路站1.4km（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_dzh_s",
+   "name": "大寨河·南端",
+   "type": "bridge",
+   "location": {
+    "lat": 31.151984,
+    "lon": 121.554357
+   },
+   "snapKm": 11.25,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "大寨河OSM南端（接北界河）；官方大寨河段(高青路-锦绣路)南界；v4此节点误标'小黄浦·华夏西路口'已正名；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "大寨河OSM南端（接北界河）；13号线康恒路站691m（OSM）；内陆节点，建议经大寨河段进出"
+   }
+  },
+  {
+   "_id": "n_ex_bjh_ka",
+   "name": "北界河·康安路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.15109,
+    "lon": 121.5521
+   },
+   "snapKm": 11.623,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "北界河×康安路（水中桥，位于康花路走廊）；二期批复'北界河2处水中桥位于康安路两侧'；北界河为规划支级河道（规划河口宽15~37m），OSM未采、卫星图无现状连续水道，全段待勘校",
+   "access": {
+    "score": 1,
+    "note": "北界河×康安路（水中桥）；13号线康恒路站702m（OSM）；北界河为规划河道待勘校，内陆节点"
+   }
+  },
+  {
+   "_id": "n_ex_bjh_ky",
+   "name": "北界河·康意路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.15057,
+    "lon": 121.54935
+   },
+   "snapKm": 11.891,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "北界河×康意路（康花路走廊穿越点）；官方'水生态-北界河(康意路以东)'西界、2026年浦生态基建〔2026〕19号河道建设工程西端（西起康意路、东至现状北界河，开挖疏拓231m）",
+   "access": {
+    "score": 1,
+    "note": "北界河×康意路；13号线康恒路站653m/11号线浦三路站1.39km（OSM）；内陆节点"
+   }
+  },
+  {
+   "_id": "n_ex_rmj_e",
+   "name": "人民江·东端（近康花河）",
+   "type": "bridge",
+   "location": {
+    "lat": 31.150284,
+    "lon": 121.5458
+   },
+   "snapKm": 12.774,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "人民江OSM东端（w399460637[2]，北界河沿康花路走廊的接入点）；距康花河东端60m（康花河=陈村港西南延伸，官方未列入六河）；v5.1新增节点",
+   "access": {
+    "score": 1,
+    "note": "人民江东端（北界河康花路走廊接入点）；近11号线浦三路站1.39km/13号线康恒路站1.4km（OSM）；内陆节点，建议经浦三路进出"
+   }
+  },
+  {
+   "_id": "n_ex_rmj_jx",
+   "name": "人民江·锦绣路口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.156264,
+    "lon": 121.541939
+   },
+   "snapKm": 13.536,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "人民江·锦绣路顶点（OSM w399460636[1]，锦绣路穿越点）；官方人民江段(三林塘港-锦绣路)东界、康桥镇'人民江(陈春港-锦绣路)'东端；人民江'<'字顶锋，北界河不经此点（v5.1改从东端进入）",
+   "access": {
+    "score": 1,
+    "note": "人民江·锦绣路顶点（北界河接入点）；13号线康恒路站700m/11号线浦三路站739m（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_ccg_jx",
+   "name": "陈春港·锦绣路口（人民江·陈春港口）",
+   "type": "bridge",
+   "location": {
+    "lat": 31.15507,
+    "lon": 121.53758
+   },
+   "snapKm": 13.972,
+   "snapOffsetM": 0.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "人民江西端/陈春港东端（OSM w399460636[0]，接水面中心线22m）；官方'陈春港(三林塘港-人民江)'东端",
+   "access": {
+    "score": 2,
+    "note": "11号线浦三路站319m（OSM）；人民江-陈春港-三林塘港三交接"
+   }
+  },
+  {
+   "_id": "n_ex_slt_n",
+   "name": "三林塘港·颈部",
+   "type": "bridge",
+   "location": {
+    "lat": 31.15562,
+    "lon": 121.53186
+   },
+   "snapKm": 14.62,
+   "snapOffsetM": 0.3,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "三林塘港颈部（w141889594[8]，三向水系：三林塘港自北来折西南、陈春港水面东条向东、陈村港向东南穿浦三路/御桥路）；官方三林塘港段(云台路-人民江)东界；v4路线从北口进入完全未经颈部，v5起改从颈部进入；位置=OSM way点",
+   "access": {
+    "score": 2,
+    "note": "11号线浦三路站407m（OSM）；三林塘港颈部（三向水系），可作上岸点"
+   }
+  },
+  {
+   "_id": "n_ex_slt_m",
+   "name": "三林塘港·中段",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.149,
+    "lon": 121.5141
+   },
+   "snapKm": 16.469,
+   "snapOffsetM": 2.8,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "三林塘港中段（近涵林路/云台路方向；w141889594[17]=w42967346[0]接缝0m）；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "11号线三林东站456m/华夏西路站490m/三林站711m（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_slt_s",
+   "name": "三林塘港·南口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1357,
+    "lon": 121.4895
+   },
+   "snapKm": 19.466,
+   "snapOffsetM": 3.3,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "三林塘港南端；官方小黄浦-涵林路段南界；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "三林塘港南口；近11号线凌兆新村站925m/三林南站974m（OSM）；建议经小黄浦/滨江段进出"
+   }
+  },
+  {
+   "_id": "n_ex_xhp_sl",
+   "name": "小黄浦·三林起点",
+   "type": "bridge",
+   "location": {
+    "lat": 31.1339,
+    "lon": 121.4779
+   },
+   "snapKm": 20.588,
+   "snapOffsetM": 3.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "小黄浦江南段（w831205508）起点；与三林塘港南口直线过渡1.12km（待勘校）；位置=OSM way端点",
+   "access": {
+    "score": 1,
+    "note": "小黄浦三林起点；近11号线三林南站763m（OSM）；内陆节点，建议经滨江段进出"
+   }
+  },
+  {
+   "_id": "n_ex_xhp_riv",
+   "name": "小黄浦·黄浦江口",
+   "type": "bridge",
+   "location": {
+    "lat": 31.15976,
+    "lon": 121.46384
+   },
+   "snapKm": 24.333,
+   "snapOffsetM": 0.4,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "小黄浦入黄浦江口（前滩滨江）；官方'黄浦江-前滩大道'段北端；位置=OSM way端点",
+   "access": {
+    "score": 2,
+    "note": "小黄浦黄浦江口；近7号线龙耀路站847m/8号线东方体育中心站1.4km(在建)（OSM）；接滨江步道"
+   }
+  },
+  {
+   "_id": "n_ex_bj_qt",
+   "name": "滨江·前滩（小黄浦口）",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.15916,
+    "lon": 121.46779
+   },
+   "snapKm": 24.714,
+   "snapOffsetM": 0.0,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "滨江段南端（东岸绿道S22[12]）；与小黄浦口同纬度正东380m过渡；v3曾接S22[21]致折返打结，v4起修正；位置=东岸绿道节点",
+   "access": {
+    "score": 2,
+    "note": "滨江·前滩（小黄浦口）；近8号线东方体育中心站869m(在建)/6号线高科西路站1.8km（OSM）"
+   }
+  },
+  {
+   "_id": "n_ex_bj_park",
+   "name": "滨江·白莲泾公园",
+   "type": "waypoint",
+   "location": {
+    "lat": 31.1963,
+    "lon": 121.4951
+   },
+   "snapKm": 31.227,
+   "snapOffsetM": 4.1,
+   "locMethod": "anchor",
+   "confidence": "verified",
+   "note": "滨江段北端（东岸绿道白莲泾公园节点，官方八景莲溪公园方向）；位置=东岸绿道节点",
+   "access": {
+    "score": 1,
+    "note": "滨江·白莲泾公园；近6号线华丰路站(在建)714m/4号线塘桥站1.7km/南码头渡口（轮渡）（OSM）"
+   }
+  }
+ ],
+ "accessDefault": {
+  "score": 1,
+  "note": "沿线站点"
+ }
+}

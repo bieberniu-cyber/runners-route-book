@@ -1,0 +1,196 @@
+/* pages/index/index.wxss — 首页（路线列表 + 功能入口） */
+
+.page {
+  min-height: 100vh;
+  background: var(--c-bg);
+  padding-bottom: 40rpx;
+}
+
+/* ── 头部 ── */
+.hero {
+  padding: 56rpx 32rpx 28rpx;
+}
+
+.hero-title {
+  font-size: 56rpx;
+  font-weight: 700;
+  color: var(--c-text);
+  letter-spacing: 2rpx;
+  line-height: 1.2;
+}
+
+.hero-sub {
+  margin-top: 10rpx;
+  font-size: var(--fs-base);
+  color: var(--c-text-3);
+}
+
+/* ── 列表 ── */
+.list {
+  padding: 0 24rpx;
+}
+
+.sec-title {
+  margin: 12rpx 0 18rpx;
+}
+
+/* ── 路线卡片 ── */
+.route-card {
+  background: var(--c-card);
+  border-radius: var(--r-lg);
+  border: 1rpx solid var(--c-line);
+  box-shadow: var(--sh-card);
+  padding: 26rpx 28rpx;
+  margin-bottom: 20rpx;
+  position: relative;
+}
+
+/* 左侧色条：按路线主色 */
+.route-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 28rpx;
+  bottom: 28rpx;
+  width: 6rpx;
+  border-radius: 0 6rpx 6rpx 0;
+  background: var(--c-primary);
+}
+
+.rc-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.rc-name {
+  flex: 1;
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--c-text);
+  line-height: 1.35;
+}
+
+.rc-type {
+  flex: none;
+  font-size: var(--fs-xs);
+  color: var(--c-primary-deep);
+  background: var(--c-primary-bg);
+  border-radius: var(--r-sm);
+  padding: 4rpx 14rpx;
+  margin-top: 4rpx;
+}
+
+.rc-stats {
+  display: flex;
+  margin-top: 24rpx;
+  gap: 12rpx;
+}
+
+.rc-stat {
+  flex: 1;
+  min-width: 0;
+  background: var(--c-bg);
+  border-radius: var(--r-md);
+  padding: 14rpx 16rpx;
+}
+
+.rc-num {
+  font-size: 44rpx;
+  font-weight: 700;
+  color: var(--c-text);
+  line-height: 1.15;
+}
+
+.rc-num.rc-ring { color: var(--c-primary); }
+.rc-num.rc-bj { color: var(--c-bj); }
+
+.rc-unit {
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  color: var(--c-text-3);
+  margin-left: 2rpx;
+}
+
+.rc-label {
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+  margin-top: 2rpx;
+}
+
+.rc-foot {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-top: 22rpx;
+  padding-top: 18rpx;
+  border-top: 1rpx solid var(--c-line-2);
+  font-size: var(--fs-sm);
+  color: var(--c-text-2);
+}
+
+.rc-go {
+  margin-left: auto;
+  color: var(--c-primary);
+  font-weight: 500;
+}
+
+.rc-plan {
+  flex: none;
+  padding: 6rpx 22rpx;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-node-deep);
+  background: var(--c-node-bg);
+  border-radius: var(--r-pill);
+}
+
+/* ── 功能入口 ── */
+.planner-entry {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  background: var(--c-card);
+  border: 1rpx solid var(--c-line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-card);
+  padding: 24rpx 26rpx;
+  margin-bottom: 20rpx;
+}
+
+.pe-icon {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: var(--r-md);
+  background: var(--c-primary-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  flex: none;
+}
+
+.pe-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.pe-title {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--c-text);
+}
+
+.pe-sub {
+  font-size: var(--fs-sm);
+  color: var(--c-text-3);
+  margin-top: 4rpx;
+  line-height: 1.5;
+}
+
+.pe-go {
+  font-size: var(--fs-lg);
+  color: var(--c-text-4);
+  flex: none;
+}

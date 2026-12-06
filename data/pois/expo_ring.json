@@ -1,0 +1,169 @@
+[
+ {
+  "id": "poi_ex_lianxi",
+  "name": "莲溪公园（白莲泾口）",
+  "nodeFrom": "n_ex_bj_pud",
+  "padKm": 0.2,
+  "themes": [
+   "亲子",
+   "地标"
+  ],
+  "confidence": "approx",
+  "note": "官方世博水环八景之一，位于白莲泾与黄浦江的交汇处，将白莲泾文化融入景观（莲花/莲叶/莲藕符号）；v2起点改为岸上步道节点，公园在步道西侧（OSM），位置待勘校",
+  "source": "上观新闻/腾讯新闻 2025-07（世博水环八景）+ OSM"
+ },
+ {
+  "id": "poi_ex_library",
+  "name": "上海图书馆东馆",
+  "nodeFrom": "n_ex_bld_e",
+  "padKm": 1.0,
+  "themes": [
+   "地标",
+   "亲子"
+  ],
+  "confidence": "verified",
+  "note": "合欢路 300 号，2022 年开馆，建筑面积约 11.5 万㎡；位于白莲泾东侧",
+  "source": "OSM Overpass 2026-10-15 + 公开信息"
+ },
+ {
+  "id": "poi_ex_chuansha",
+  "name": "川杨杉影（三河交汇）",
+  "nodeFrom": "n_ex_dzh_n",
+  "padKm": 0.0,
+  "themes": [
+   "地标",
+   "亲子"
+  ],
+  "confidence": "verified",
+  "note": "官方世博水环八景之一，位于白莲泾、川杨河、大寨河三河交汇处（OSM实测川杨河穿大寨河北端0m，即本节点）；设计融入林间体育与儿童活动设施，全龄友好；v4此节点误名'无名河·川杨河×小黄浦'，v5正名为大寨河·北口",
+  "source": "上观新闻/腾讯新闻 2025-07 + OSM 川杨河 way869135480 2026-10-19 实测0m"
+ },
+ {
+  "id": "poi_ex_qiantan",
+  "name": "前滩太古里/东方体育中心",
+  "nodeFrom": "n_ex_xhp_riv",
+  "padKm": 0.5,
+  "themes": [
+   "补给",
+   "地标"
+  ],
+  "confidence": "approx",
+  "note": "终点区域近前滩太古里商圈与 6/8/11 号线东方体育中心站；跑后补给主选",
+  "source": "公开信息（坐标待核）"
+ },
+ {
+  "id": "poi_ex_binjiang",
+  "name": "黄浦江滨江·前滩",
+  "nodeFrom": "n_ex_bj_qt",
+  "padKm": 1.2,
+  "themes": [
+   "江景",
+   "日落"
+  ],
+  "confidence": "verified",
+  "note": "前滩滨江（东岸绿道共线段），西向观江，5-9月日落方向；v5环线南半闭合点",
+  "source": "OSM + 公开滨江信息 2026-10-15"
+ },
+ {
+  "id": "poi_ex_jinqiao",
+  "name": "锦绣前程（锦绣路·白莲泾）",
+  "nodeFrom": "n_ex_bld_mid",
+  "padKm": 0.5,
+  "themes": [
+   "地标"
+  ],
+  "confidence": "approx",
+  "note": "官方世博水环八景之一，位于锦绣路白莲泾段；具体景点范围待勘校",
+  "source": "腾讯新闻 2025-07（位置待勘校）"
+ },
+ {
+  "id": "poi_ex_yuqi",
+  "name": "御桥云湾（御桥·大寨河）",
+  "nodeFrom": "n_ex_dzh_n",
+  "padKm": 1.0,
+  "themes": [
+   "地标"
+  ],
+  "confidence": "approx",
+  "note": "官方世博水环八景之一，位于北蔡御桥大寨河区域（近大寨河×御北路穿越点，v5节点序位8.7km处）；OSM未采大寨河具名段，位置待勘校",
+  "source": "腾讯新闻 2025-07（位置待勘校）"
+ },
+ {
+  "id": "poi_ex_sanlin",
+  "name": "三林塘港（云台路-涵林路）",
+  "nodeFrom": "n_ex_slt_m",
+  "padKm": 0.0,
+  "themes": [
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "官方世博水环6河之一，二期实施段云台路-涵林路4.1km；v5经陈春港从颈部(idx8)进入三林塘港（v4误从北口经橙河+三林北港进入，已修正）",
+  "source": "浦环〔2025〕108号 + OSM 2026-10-19"
+ },
+ {
+  "id": "poi_ex_qiantan_bj",
+  "name": "前滩滨江（小黄浦口）",
+  "nodeFrom": "n_ex_xhp_riv",
+  "padKm": 0.5,
+  "themes": [
+   "江景",
+   "日落"
+  ],
+  "confidence": "verified",
+  "note": "小黄浦入黄浦江口（前滩滨江，官方小黄浦段黄浦江-前滩大道北端）；v5环线南半闭合点，接东岸绿道滨江步道",
+  "source": "OSM 2026-10-19 + 浦环〔2025〕108号"
+ },
+ {
+  "id": "poi_ex_yangguang",
+  "name": "阳光三林（三林塘港段）",
+  "nodeFrom": "n_ex_slt_m",
+  "padKm": 0.5,
+  "themes": [
+   "地标",
+   "亲子"
+  ],
+  "confidence": "approx",
+  "note": "官方世博水环八景之一，位于三林地区中心/三林塘港段；具体景点范围待勘校",
+  "source": "腾讯新闻 2025-07（位置待勘校）"
+ },
+ {
+  "id": "poi_ex_luyin",
+  "name": "绿茵逐浪（前滩第一湾）",
+  "nodeFrom": "n_ex_xhp_riv",
+  "padKm": 0.8,
+  "themes": [
+   "地标",
+   "亲子",
+   "江景"
+  ],
+  "confidence": "approx",
+  "note": "官方世博水环八景之一，前滩核心区域绿地、黄浦江进入腹地的第一个滨水突岸，以水上运动为特色打造'逐浪前滩、水陆运动主题世博水环第一湾'；v5新增POI",
+  "source": "上观新闻/腾讯新闻 2025-07（位置待勘校）"
+ },
+ {
+  "id": "poi_ex_linpu",
+  "name": "林浦莺飞（三林-浦江方向）",
+  "nodeFrom": "n_ex_slt_s",
+  "padKm": 1.0,
+  "themes": [
+   "地标",
+   "江景"
+  ],
+  "confidence": "approx",
+  "note": "官方世博水环八景之一，三林塘港南口→小黄浦→黄浦江方向（林浦莺飞取名三林+浦江）；v5新增POI，具体景点范围待勘校",
+  "source": "腾讯新闻 2025-07（位置待勘校）"
+ },
+ {
+  "id": "poi_ex_guyun",
+  "name": "古韵新章（三林塘港段）",
+  "nodeFrom": "n_ex_slt_m",
+  "padKm": 1.2,
+  "themes": [
+   "地标",
+   "亲子"
+  ],
+  "confidence": "approx",
+  "note": "官方世博水环八景之一，三林塘港段（三林老街/云台路方向）；v5新增POI，具体景点范围待勘校",
+  "source": "腾讯新闻 2025-07（位置待勘校）"
+ }
+]

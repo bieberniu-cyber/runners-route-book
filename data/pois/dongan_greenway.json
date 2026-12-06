@@ -1,0 +1,525 @@
+[
+ {
+  "id": "poi_dg_wjy01",
+  "name": "望江驿 1 号",
+  "nodeFrom": "n_dg_yangpubridge",
+  "nodeTo": "n_dg_yangpubridge",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.542241,
+   "lat": 31.254236
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 43m，沿线 0.36km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy02",
+  "name": "望江驿 2 号",
+  "nodeFrom": "n_dg_minsheng",
+  "nodeTo": "n_dg_minsheng",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.533224,
+   "lat": 31.249148
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 18m，沿线 1.43km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy03",
+  "name": "望江驿 3 号",
+  "nodeFrom": "n_dg_qichangzhan",
+  "nodeTo": "n_dg_qichangzhan",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.51772,
+   "lat": 31.246361
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 19m，沿线 3.00km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy04",
+  "name": "望江驿 4 号",
+  "nodeFrom": "n_dg_qichangzhan",
+  "nodeTo": "n_dg_qichangzhan",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.508113,
+   "lat": 31.24659
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 35m，沿线 4.01km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy05",
+  "name": "望江驿 5 号",
+  "nodeFrom": "n_dg_taitongzhan",
+  "nodeTo": "n_dg_taitongzhan",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.500035,
+   "lat": 31.245618
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 9m，沿线 4.93km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy06",
+  "name": "望江驿 6 号",
+  "nodeFrom": "n_dg_lujiazui_bend",
+  "nodeTo": "n_dg_lujiazui_bend",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.493927,
+   "lat": 31.243482
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 9m，沿线 5.57km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy07",
+  "name": "望江驿 7 号",
+  "nodeFrom": "n_dg_puminglu",
+  "nodeTo": "n_dg_puminglu",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.502027,
+   "lat": 31.229139
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 7m，沿线 7.74km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy08",
+  "name": "望江驿 8 号",
+  "nodeFrom": "n_dg_pudianlu",
+  "nodeTo": "n_dg_pudianlu",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.506425,
+   "lat": 31.22273
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 9m，沿线 8.60km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy09",
+  "name": "望江驿 9 号",
+  "nodeFrom": "n_dg_tangqiao",
+  "nodeTo": "n_dg_tangqiao",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.507117,
+   "lat": 31.213982
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 17m，沿线 9.66km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy10",
+  "name": "望江驿 10 号",
+  "nodeFrom": "n_dg_bailianjing",
+  "nodeTo": "n_dg_bailianjing",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.49873,
+   "lat": 31.200267
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 10m，沿线 11.57km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy11",
+  "name": "望江驿 11 号",
+  "nodeFrom": "n_dg_bailianjing",
+  "nodeTo": "n_dg_bailianjing",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.495115,
+   "lat": 31.195667
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 17m，沿线 12.20km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy12",
+  "name": "望江驿 12 号",
+  "nodeFrom": "n_dg_gaokexilu",
+  "nodeTo": "n_dg_gaokexilu",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "approx",
+  "location": {
+   "lon": 121.488673,
+   "lat": 31.192029
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 0m，沿线 13.00km 处",
+  "source": "邻站（11/13 号）沿线内插，待实勘"
+ },
+ {
+  "id": "poi_dg_wjy13",
+  "name": "望江驿 13 号",
+  "nodeFrom": "n_dg_expo_park",
+  "nodeTo": "n_dg_expo_park",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.476703,
+   "lat": 31.188087
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 41m，沿线 14.32km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy14",
+  "name": "望江驿 14 号",
+  "nodeFrom": "n_dg_expo_park",
+  "nodeTo": "n_dg_expo_park",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.472075,
+   "lat": 31.187161
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 15m，沿线 14.85km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy15",
+  "name": "望江驿 15 号",
+  "nodeFrom": "n_dg_yaolonglu",
+  "nodeTo": "n_dg_yaolonglu",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.463814,
+   "lat": 31.17587
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 5m，沿线 16.59km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy16",
+  "name": "望江驿 16 号",
+  "nodeFrom": "n_dg_yaohua",
+  "nodeTo": "n_dg_yaohua",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.467849,
+   "lat": 31.165835
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 15m，沿线 17.84km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy17",
+  "name": "望江驿 17 号",
+  "nodeFrom": "n_dg_qiantan_friend",
+  "nodeTo": "n_dg_qiantan_friend",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "approx",
+  "location": {
+   "lon": 121.465965,
+   "lat": 31.156768
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 0m，沿线 19.04km 处",
+  "source": "邻站（16/18 号）沿线内插，待实勘"
+ },
+ {
+  "id": "poi_dg_wjy18",
+  "name": "望江驿 18 号",
+  "nodeFrom": "n_dg_qiantan_leisure",
+  "nodeTo": "n_dg_qiantan_leisure",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.459682,
+   "lat": 31.150793
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 9m，沿线 20.09km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy19",
+  "name": "望江驿 19 号",
+  "nodeFrom": "n_dg_qiantandadao",
+  "nodeTo": "n_dg_qiantandadao",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.455685,
+   "lat": 31.147045
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 26m，沿线 20.73km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy20",
+  "name": "望江驿 20 号",
+  "nodeFrom": "n_dg_qiantandadao",
+  "nodeTo": "n_dg_qiantandadao",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.456485,
+   "lat": 31.144698
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 13m，沿线 21.06km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy21",
+  "name": "望江驿 21 号",
+  "nodeFrom": "n_dg_manliyi",
+  "nodeTo": "n_dg_manliyi",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.459982,
+   "lat": 31.139253
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 14m，沿线 21.88km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_wjy22",
+  "name": "望江驿 22 号",
+  "nodeFrom": "n_dg_xupubridge",
+  "nodeTo": "n_dg_xupubridge",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "approx",
+  "location": {
+   "lon": 121.46662,
+   "lat": 31.13083
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 0m，沿线 23.34km 处",
+  "source": "邻站（21/23 号）沿线内插，待实勘"
+ },
+ {
+  "id": "poi_dg_wjy23",
+  "name": "望江驿 23 号",
+  "nodeFrom": "n_dg_xupubridge",
+  "nodeTo": "n_dg_xupubridge",
+  "padKm": 0.3,
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "location": {
+   "lon": 121.468329,
+   "lat": 31.126224
+  },
+  "note": "东岸滨江标准驿站（厕所/休息室/直饮水/售卖机/AED）；距步道 16m，沿线 23.88km 处",
+  "source": "腾讯位置服务 POI（2026-10-15 实测坐标，GCJ→WGS 逆变换）"
+ },
+ {
+  "id": "poi_dg_lujiazui_skyline",
+  "name": "陆家嘴天际线（隔江）",
+  "nodeFrom": "n_dg_lujiazui_bend",
+  "nodeTo": "n_dg_dongchanglu",
+  "themes": [
+   "夜景",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "陆家嘴弯顶隔江观对岸楼群（东方明珠/上海中心方向）；夜间灯光与日间天际线",
+  "source": "轨迹形态（浦西岸朝东视野）"
+ },
+ {
+  "id": "poi_dg_1862",
+  "name": "1862 船厂望江驿",
+  "nodeFrom": "n_dg_yangjiadu",
+  "nodeTo": "n_dg_yangjiadu",
+  "padKm": 0.3,
+  "themes": [
+   "日落",
+   "江景"
+  ],
+  "confidence": "approx",
+  "note": "老白渡滨江段西向观江点（船厂1862艺术中心方向），项目记忆标注为最佳日落点",
+  "source": "项目记忆（位置待勘校）"
+ },
+ {
+  "id": "poi_dg_binjiang_sunset",
+  "name": "东岸滨江日落段",
+  "nodeFrom": "n_dg_lujiazui_bend",
+  "nodeTo": "n_dg_xupubridge",
+  "themes": [
+   "日落",
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "浦江东岸朝西无遮挡，日落方向；弯顶以南全线均适宜",
+  "source": "轨迹形态（朝向西侧黄浦江）"
+ },
+ {
+  "id": "poi_dg_night",
+  "name": "东岸夜景灯光带",
+  "nodeFrom": "n_dg_yangpubridge",
+  "nodeTo": "n_dg_nanpubridge",
+  "themes": [
+   "夜景"
+  ],
+  "confidence": "verified",
+  "note": "2018 年东岸滨江大规模夜景改造；陆家嘴/其昌栈/东昌路段灯光集中",
+  "source": "上海市政协新闻传播中心（2018 东岸夜景改造）"
+ },
+ {
+  "id": "poi_dg_expo",
+  "name": "世博公园·亩中山水园",
+  "nodeFrom": "n_dg_expo_park",
+  "nodeTo": "n_dg_expo_park",
+  "padKm": 0.15,
+  "themes": [
+   "亲子",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "世博公园滨江段 + 亩中山水园（OSM 31.1921,121.4908）；工业遗存更新样板",
+  "source": "OSM leisure=park"
+ },
+ {
+  "id": "poi_dg_houtan",
+  "name": "后滩公园",
+  "nodeFrom": "n_dg_houtan",
+  "nodeTo": "n_dg_houtan",
+  "padKm": 0.2,
+  "themes": [
+   "亲子",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "后滩公园（世博后滩湿地，Photon 定位）；望江驿 13/14 号所在绿地",
+  "source": "Photon；上观新闻 2024-02 望江驿点位表"
+ },
+ {
+  "id": "poi_dg_qiantan",
+  "name": "前滩休闲公园",
+  "nodeFrom": "n_dg_qiantan_leisure",
+  "nodeTo": "n_dg_qiantan_leisure",
+  "padKm": 0.2,
+  "themes": [
+   "亲子",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "前滩休闲公园（Photon 定位）；望江驿 18 号所在绿地",
+  "source": "Photon；上观新闻 2024-02"
+ },
+ {
+  "id": "poi_dg_qichangzhan_bridge",
+  "name": "其昌栈桥",
+  "nodeFrom": "n_dg_qichangzhan",
+  "nodeTo": "n_dg_qichangzhan",
+  "padKm": 0.1,
+  "themes": [
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "2017 年底建成，主桥全长 340m、宽 5m；三道抬升跨越轮渡口与东方路隧道",
+  "source": "上海市绿化市容局（黄浦江滨水空间宝藏路线）"
+ },
+ {
+  "id": "poi_dg_ferry",
+  "name": "轮渡体验（9 站）",
+  "nodeFrom": "n_dg_minsheng",
+  "nodeTo": "n_dg_nanmatou",
+  "themes": [
+   "轮渡",
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "东岸贯通穿越 9 个轮渡站（民生路/其昌栈/泰同栈/东昌路/杨家渡/塘桥/南码头等），官方建 12 座园桥跨越轮渡口打通断点；2 元轮渡可随时下岸",
+  "source": "百度百科·浦东滨江（贯通工程）"
+ },
+ {
+  "id": "poi_dg_bridges",
+  "name": "四桥连珠（杨浦/南浦/卢浦/徐浦）",
+  "nodeFrom": "n_dg_yangpubridge",
+  "nodeTo": "n_dg_xupubridge",
+  "themes": [
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "路线北起杨浦大桥、穿南浦大桥、过卢浦大桥、止徐浦大桥；步道自浦东侧桥下穿过",
+  "source": "官方贯通口径 + 本路线节点"
+ }
+]

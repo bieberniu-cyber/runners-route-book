@@ -1,0 +1,125 @@
+/** miniprogram/app.wxss — 全局设计变量 + 通用组件
+ *  单位统一 rpx（750rpx = 屏宽）；颜色/圆角/间距/字号全部走变量，页面只引用不硬编码。
+ *  色板：暖米底 + 深蓝主色 + 紫(节点)/绿(滨江)/琥珀(提示) 三个语义色。
+ *  兼容旧变量名（--c-ring / --c-ring-deep），详情页无需同步改。
+ */
+page {
+  /* ── 色板 ── */
+  --c-bg: #F4F2EC;
+  --c-bg-2: #EDEAE2;
+  --c-card: #FFFFFF;
+  --c-text: #262624;
+  --c-text-2: #5C5B57;
+  --c-text-3: #8A8880;
+  --c-text-4: #B4B2A9;
+  --c-line: #E7E4DB;
+  --c-line-2: #F0EEE8;
+
+  --c-primary: #2F6FBF;
+  --c-primary-deep: #1B4F8F;
+  --c-primary-bg: #E9F1FA;
+
+  --c-node: #6D4FE0;
+  --c-node-deep: #3F2E96;
+  --c-node-bg: #EEEBFD;
+
+  --c-bj: #169C74;
+  --c-bj-deep: #0C6A4E;
+  --c-bj-bg: #E0F4ED;
+
+  --c-amber: #8A5209;
+  --c-amber-bg: #FBEEDB;
+
+  --c-danger: #C0392B;
+  --c-danger-bg: #FCECEA;
+
+  /* 兼容旧名 */
+  --c-ring: #2F6FBF;
+  --c-ring-deep: #1B4F8F;
+
+  /* ── 圆角 ── */
+  --r-sm: 12rpx;
+  --r-md: 20rpx;
+  --r-lg: 28rpx;
+  --r-pill: 999rpx;
+
+  /* ── 间距 ── */
+  --sp-1: 8rpx;
+  --sp-2: 16rpx;
+  --sp-3: 24rpx;
+  --sp-4: 32rpx;
+  --sp-5: 48rpx;
+
+  /* ── 字号 ── */
+  --fs-xs: 20rpx;
+  --fs-sm: 22rpx;
+  --fs-base: 26rpx;
+  --fs-md: 28rpx;
+  --fs-lg: 32rpx;
+  --fs-xl: 40rpx;
+  --fs-2xl: 52rpx;
+
+  /* ── 阴影 ── */
+  --sh-card: 0 2rpx 12rpx rgba(38, 38, 36, 0.05);
+  --sh-float: 0 6rpx 24rpx rgba(38, 38, 36, 0.10);
+
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-size: var(--fs-md);
+  line-height: 1.6;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── 通用卡片 ── */
+.card {
+  background: var(--c-card);
+  border-radius: var(--r-lg);
+  border: 1rpx solid var(--c-line);
+  box-shadow: var(--sh-card);
+}
+
+/* ── 通用胶囊标签 ── */
+.chip {
+  display: inline-block;
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  padding: 2rpx 14rpx;
+  border-radius: var(--r-pill);
+  background: var(--c-bg-2);
+  color: var(--c-text-2);
+  margin-right: var(--sp-1);
+}
+
+/* ── 区块小标题 ── */
+.sec-title {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--c-text-2);
+  letter-spacing: 1rpx;
+}
+
+/* ── 加载 / 空态 / 错误 ── */
+.loading,
+.empty {
+  padding: 160rpx 0;
+  text-align: center;
+  color: var(--c-text-3);
+  font-size: var(--fs-base);
+}
+
+.error-box {
+  padding: 160rpx 60rpx;
+  text-align: center;
+  color: var(--c-text-2);
+  font-size: var(--fs-base);
+  line-height: 1.8;
+}
+
+/* ── 页脚说明 ── */
+.foot-dim {
+  text-align: center;
+  font-size: var(--fs-xs);
+  color: var(--c-text-4);
+  margin: var(--sp-4) 0 var(--sp-5);
+}

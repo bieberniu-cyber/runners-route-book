@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跑者路书 · 上传体验版操作指引</title>
+<style>
+  html, body { margin:0; padding:0; background:#F5F4F0; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; color:#1F1E1B; }
+  .wrap { max-width:860px; margin:0 auto; padding:28px 20px 60px; }
+  h1 { font-size:20px; margin:0 0 6px; }
+  .sub { font-size:13px; color:#6B6960; margin-bottom:22px; }
+  .card { background:#fff; border:1px solid #E3E0D8; border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+  .card h2 { font-size:15px; margin:0 0 12px; display:flex; align-items:center; gap:8px; }
+  .num { width:22px; height:22px; border-radius:50%; background:#185FA5; color:#fff; font-size:12.5px; display:inline-flex; align-items:center; justify-content:center; flex:none; }
+  .card p, .card li { font-size:13px; line-height:1.75; color:#3D3B35; }
+  .card ul { margin:8px 0 0; padding-left:20px; }
+  .card b { color:#1F1E1B; }
+  .kbd { background:#F0EEE7; border:1px solid #D8D4C8; border-radius:5px; padding:1px 7px; font-size:12px; font-family:Consolas,monospace; }
+  .warn { background:#FDF6E7; border:1px solid #EBD9AE; border-radius:9px; padding:11px 14px; font-size:12.5px; line-height:1.7; color:#6B5420; margin-top:12px; }
+  svg { display:block; max-width:100%; height:auto; margin:12px 0 4px; border:1px solid #E3E0D8; border-radius:8px; }
+  .cap { font-size:11.5px; color:#9C998F; margin-bottom:6px; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; margin-top:10px; }
+  th, td { border:1px solid #E3E0D8; padding:7px 10px; text-align:left; line-height:1.6; }
+  th { background:#F7F5EF; font-weight:600; }
+  .flow { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:12.5px; color:#3D3B35; margin-top:8px; }
+  .flow .step { background:#F0EEE7; border-radius:6px; padding:5px 11px; }
+  .flow .arr { color:#9C998F; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>上传体验版 · 操作指引</h1>
+  <div class="sub">项目 runner-book（AppID wx63735073d6dd17a4）· 上传后可用手机微信打开体验版</div>
+
+  <div class="card">
+    <h2><span class="num">1</span>微信开发者工具里点「上传」</h2>
+    <p>用微信开发者工具打开本项目（目录选 <span class="kbd">C:\Users\biebe\WorkBuddy\跑者路书</span>，AppID 会自动带出）。确认左上角项目名是 <b>runner-book</b> 后，点右上角工具栏的 <b>「上传」</b>按钮：</p>
+    <svg viewBox="0 0 640 180" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="640" height="180" fill="#FCFBF8"/>
+      <rect x="0" y="0" width="640" height="26" fill="#F0EEE7"/>
+      <text x="12" y="17" font-size="11" fill="#6B6960">runner-book — 微信开发者工具</text>
+      <rect x="470" y="3" width="72" height="20" rx="4" fill="#185FA5"/>
+      <text x="486" y="17" font-size="11.5" fill="#fff" font-weight="600">上 传</text>
+      <rect x="550" y="3" width="80" height="20" rx="4" fill="#fff" stroke="#D8D4C8"/>
+      <text x="564" y="17" font-size="11.5" fill="#3D3B35">预 览</text>
+      <rect x="12" y="36" width="160" height="130" rx="6" fill="#fff" stroke="#E3E0D8"/>
+      <text x="24" y="56" font-size="11" fill="#6B6960">模拟器</text>
+      <text x="24" y="76" font-size="11" fill="#6B6960">编辑器</text>
+      <text x="24" y="96" font-size="11" fill="#6B6960">调试器</text>
+      <text x="24" y="116" font-size="11" fill="#6B6960">云开发</text>
+      <rect x="184" y="36" width="440" height="130" rx="6" fill="#fff" stroke="#E3E0D8"/>
+      <text x="200" y="60" font-size="11" fill="#9C998F">← 这里是小程序预览（手机扫码可看真机效果）</text>
+      <rect x="200" y="80" width="408" height="70" rx="4" fill="#F7F5EF" stroke="#E3E0D8" stroke-dasharray="4 3"/>
+      <text x="216" y="104" font-size="11" fill="#6B6960">首页 / 路线详情 / 规划器 / 跨路线导航</text>
+      <text x="216" y="124" font-size="11" fill="#9C998F">五条路线种子已内置（本地数据，无需云开发）</text>
+      <path d="M 470 34 L 470 60" stroke="#185FA5" stroke-width="1.6" stroke-dasharray="3 2"/>
+      <path d="M 470 60 L 500 60" stroke="#185FA5" stroke-width="1.6"/>
+    </svg>
+    <div class="cap">示意图：右上角「上传」按钮位置</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span>填版本号和备注</h2>
+    <p>上传弹窗里填一个能认出来的版本号（建议带日期），备注写清这版改了什么：</p>
+    <ul>
+      <li>版本号：<span class="kbd">20261017-v1</span>（或 <span class="kbd">1.0.0</span>）</li>
+      <li>项目备注：<span class="kbd">五条路线（水环/东岸/花木/南浦/世博）+ 规划器 + 主题寻踪</span></li>
+    </ul>
+    <p>点「确定」，等几秒上传完成（会提示“上传成功”）。</p>
+    <div class="warn">⚠️ 如果工具提示「上传代码大小超出限制」：主包目前约 200KB（五条路线种子），远小于 2MB 限制，正常不会遇到；真遇到了把 <span class="kbd">prototypes/</span> 目录从小程序目录移出即可（它不属于小程序包）。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span>到公众平台设为体验版</h2>
+    <p>上传只是把代码传到微信服务器，还要去后台“放行”：</p>
+    <div class="flow">
+      <span class="step">登录 mp.weixin.qq.com</span><span class="arr">→</span>
+      <span class="step">管理 → 版本管理</span><span class="arr">→</span>
+      <span class="step">开发版本列表</span><span class="arr">→</span>
+      <span class="step">选刚传的版本</span><span class="arr">→</span>
+      <span class="step">设为体验版</span>
+    </div>
+    <svg viewBox="0 0 640 190" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="640" height="190" fill="#FCFBF8"/>
+      <rect x="0" y="0" width="640" height="28" fill="#07C160"/>
+      <text x="14" y="19" font-size="11.5" fill="#fff" font-weight="600">微信公众平台 · 小程序</text>
+      <text x="500" y="19" font-size="11" fill="#EFFBF3">版本管理</text>
+      <rect x="0" y="28" width="150" height="162" fill="#F7F5EF"/>
+      <text x="16" y="52" font-size="11" fill="#6B6960">首页</text>
+      <text x="16" y="74" font-size="11" fill="#185FA5" font-weight="600">管理</text>
+      <text x="30" y="96" font-size="11" fill="#185FA5" font-weight="600">版本管理</text>
+      <text x="30" y="118" font-size="11" fill="#6B6960">成员管理</text>
+      <text x="30" y="140" font-size="11" fill="#6B6960">性能面板</text>
+      <rect x="166" y="44" width="460" height="136" rx="6" fill="#fff" stroke="#E3E0D8"/>
+      <text x="182" y="66" font-size="11.5" fill="#3D3B35" font-weight="600">开发版本</text>
+      <rect x="182" y="78" width="428" height="34" rx="5" fill="#F7F5EF" stroke="#E3E0D8"/>
+      <text x="194" y="99" font-size="11" fill="#3D3B35">20261017-v1 · 五条路线 + 规划器 + 主题寻踪</text>
+      <rect x="500" y="85" width="52" height="20" rx="4" fill="#07C160"/>
+      <text x="509" y="99" font-size="10.5" fill="#fff">体验版</text>
+      <text x="560" y="99" font-size="10.5" fill="#185FA5">详情</text>
+      <text x="182" y="132" font-size="11" fill="#9C998F">线上版本：暂无（未提交审核）</text>
+      <rect x="182" y="142" width="428" height="28" rx="5" fill="#fff" stroke="#E3E0D8" stroke-dasharray="4 3"/>
+      <text x="194" y="160" font-size="11" fill="#9C998F">提交审核后这里会出现「审核版本」</text>
+    </svg>
+    <div class="cap">示意图：版本管理页 → 开发版本点「设为体验版」</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">4</span>加体验成员 + 手机打开</h2>
+    <ul>
+      <li><b>体验成员</b>：管理 → 成员管理 → 体验成员 → 添加你的微信号（不加成员的话，体验版打开会提示“没有体验资格”）</li>
+      <li><b>手机打开</b>：公众平台「版本管理」页有体验版二维码，微信扫一扫即可；或在小程序里搜索「跑者路书」→ 开发者工具「预览」生成的码也行</li>
+      <li><b>看的是不是最新版</b>：体验版每次上传会覆盖，手机上把小程序**删掉重新进**（下拉刷新不够，微信有缓存）</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>常见问题对照</h2>
+    <table>
+      <tr><th style="width:38%">现象</th><th>原因 / 处理</th></tr>
+      <tr><td>上传成功但手机上还是旧版</td><td>微信缓存。删除小程序 → 重新扫码进入</td></tr>
+      <tr><td>提示「该小程序未发布 / 没有体验资格」</td><td>没设为体验版，或微信号没加到体验成员</td></tr>
+      <tr><td>「📍 定位」点了没反应/失败</td><td>公众平台「用户隐私保护指引」要勾选位置信息（已做）；还要在手机系统设置里给微信开定位权限</td></tr>
+      <tr><td>地图轨迹整体偏移几百米</td><td>不会出现——种子 WGS-84 已在数据层统一转 GCJ-02</td></tr>
+      <tr><td>路线列表只有 1 条</td><td>旧版缓存。删小程序重进；或确认传的是最新代码</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>体验版之后（可选）</h2>
+    <p>体验版稳定后，如果要发给更多人或上线正式版，还需要：<b>小程序备案</b>（微信会引导，约 3-10 个工作日）、<b>类目审核</b>（建议「工具 → 信息查询」）、<b>隐私指引正式提交</b>。这些都可以等体验版用顺了再走——不阻塞你现在测试。</p>
+  </div>
+</div>
+</body>
+</html>

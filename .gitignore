@@ -1,0 +1,37 @@
+# ---- 密钥与本地配置 ----
+miniprogram/config.js
+miniprogram/project.private.config.json
+project.private.config.json
+.env
+*.key
+
+# ---- 依赖 ----
+node_modules/
+package-lock.json
+
+# ---- 数据生产中间产物 ----
+# 原始采集（GPX / OSM Overpass 原始返回 / 官方规划 PDF）体积大且含第三方版权材料
+data/raw/
+# 调试用图片、切片、矩阵
+data/processed/audit/
+*.png
+!miniprogram/images/*.png
+!assets/*.png
+*.jpg
+*.jpeg
+*.npy
+*.pdf
+*.svg
+*.broken.bak
+*.broken.bak2
+*.pre-dezigzag.bak
+
+# 临时脚本与临时数据
+tmp_*
+*_tmp.json
+
+# ---- 工具与系统 ----
+.workbuddy/
+.wbapp_*.genie
+.DS_Store
+Thumbs.db

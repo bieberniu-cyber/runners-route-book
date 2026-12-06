@@ -1,0 +1,72 @@
+<!--pages/cross/index.wxml — 跨路线导航：任意起点 → 目标路线，多入口推荐-->
+<view class="page">
+  <view class="loading" wx:if="{{loading}}">加载中…</view>
+
+  <block wx:else>
+    <!-- 起点 -->
+    <view class="panel">
+      <view class="p-title">从哪里出发？</view>
+      <view class="origin-row">
+        <input class="origin-input" placeholder="如：世纪公园二号门 / 民生路渡口" value="{{originText}}" bindinput="onOriginInput" />
+        <view class="loc-btn {{locating ? 'dis' : ''}}" bindtap="onLocate">{{locating ? '…' : '📍 地图选点'}}</view>
+      </view>
+      <view class="search-btn" bindtap="onOriginSearch">🔍 匹配起点</view>
+      <view class="origin-show" wx:if="{{origin}}">✓ 起点：{{origin.name}}</view>
+    </view>
+
+    <!-- 目标路线 + 跑段 -->
+    <view class="panel">
+      <view class="p-title">跑去哪条路线？</view>
+      <picker range="{{routes}}" range-key="name" value="{{routeIdx}}" bindchange="onRoutePick">
+        <view class="picker-show"> {{routes[routeIdx].name || '选择路线'}} ▾</view>
+      </picker>
+
+      <view class="p-label">怎么到入口？</view>
+      <view class="quick-row">
+        <view class="q-chip {{accMode === 'walk' ? 'on' : ''}}" data-m="walk" bindtap="onAccMode">🚶 步行</view>
+        <view class="q-chip {{accMode === 'transit' ? 'on' : ''}}" data-m="transit" bindtap="onAccMode">🚇 公交地铁</view>
+      </view>
+
+      <view class="p-label">上道后想跑多远？（0 = 只送到入口）</view>
+      <view class="quick-row">
+        <view wx:for="{{quickKm}}" wx:key="*this"
+          class="q-chip {{target === item ? 'on' : ''}}"
+          data-km="{{item}}" bindtap="onQuickKm">{{item === 0 ? '不跑' : item + 'km'}}</view>
+      </view>
+
+      <view class="p-label">跑步配速</view>
+      <picker range="{{paces}}" range-key="label" value="{{paceIdx}}" bindchange="onPacePick">
+        <view class="picker-show">{{paces[paceIdx].label}} /km ▾</view>
+      </picker>
+
+      <view class="go-btn {{searching ? 'dis' : ''}}" bindtap="onSearch">{{searching ? '计算中…' : '查入口推荐'}}</view>
+      <view class="key-hint">{{hasKey ? '✓ 已接入腾讯步行规划（真实城市路径）' : '未配置地图 key：步行距离为直线估算。在 miniprogram/config.js 填入腾讯位置服务 key 可启用真实路径。'}}</view>
+    </view>
+
+    <!-- 入口推荐 -->
+    <view class="panel" wx:if="{{entries.length}}">
+      <view class="p-title">进入 {{routes[routeIdx].name}} 的推荐入口（按距离排序）</view>
+      <view class="walk-warn" wx:if="{{walkWarn}}">⚠️ {{walkWarn}}</view>
+      <view wx:for="{{entries}}" wx:key="seq" class="entry-card">
+        <view class="ec-head" data-seq="{{index}}" bindtap="onExpand">
+          <view class="ec-rank">{{index + 1}}</view>
+          <view class="ec-main">
+            <view class="ec-title">{{item.entryTitle}}</view>
+            <view class="ec-line">{{item.walkText}}</view>
+            <view class="ec-line ec-desc" wx:if="{{item.accDesc}}">{{item.accDesc}}</view>
+            <view class="ec-line">{{item.runText}}</view>
+            <view class="ec-total">{{item.totalText}}</view>
+          </view>
+          <view class="ec-go">{{expandSeq === index ? '▾' : '▸'}}</view>
+        </view>
+        <view class="ec-map" wx:if="{{expandSeq === index}}">
+          <map id="pvmap" class="pv-map" latitude="{{31.235}}" longitude="{{121.530}}" scale="11"
+            polyline="{{previewPolylines}}" markers="{{previewMarkers}}"></map>
+          <view class="pv-hint">蓝线=接驳段{{entries[index].accMode === 'transit' ? '（地铁/公交+步行）' : (entries[index].walkReal ? '（真实路径）' : '（直连示意）')}} · 红线=上道后跑段</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="foot-dim">跑者路书 · 跨路线导航 · 步行段来源：{{hasKey ? '腾讯位置服务' : '直线估算（×1.35）'}}</view>
+  </block>
+</view>

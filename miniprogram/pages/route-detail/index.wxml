@@ -1,0 +1,105 @@
+<!--pages/route-detail/index.wxml — M2 路线详情页（多路线：陆家嘴水环 / 东岸绿道）-->
+<view class="page" wx:if="{{!loading && !error && route}}">
+  <!-- 头部：路线信息 + 汇总 -->
+  <view class="header">
+    <view class="h-title">{{route.name}}</view>
+    <view class="h-sub">{{route.startNodeName}}出发 · {{route.isLoop === false ? '点对点' : '闭环'}} {{route.segCount}} 段</view>
+    <view class="stats">
+      <view class="stat">
+        <view class="stat-num">{{route.totalKm}}<text class="stat-unit">km</text></view>
+        <view class="stat-label">总里程</view>
+      </view>
+      <view class="stat stat-ring">
+        <view class="stat-num">{{route.ringKm}}<text class="stat-unit">km</text></view>
+        <view class="stat-label">{{mainStatLabel}}</view>
+      </view>
+      <view class="stat stat-bj">
+        <view class="stat-num">{{route.binjiangKm}}<text class="stat-unit">km</text></view>
+        <view class="stat-label">{{extStatLabel}}</view>
+      </view>
+    </view>
+    <view class="src-badge {{dataSource === 'cloud' ? 'src-cloud' : 'src-local'}}">
+      {{dataSource === 'cloud' ? '数据源：云数据库' : '数据源：本地种子（云开发未接入）'}}
+    </view>
+  </view>
+
+  <!-- 地图 -->
+  <view class="map-wrap">
+    <map
+      id="rmap"
+      class="map"
+      latitude="{{mapLat}}"
+      longitude="{{mapLon}}"
+      scale="{{mapScale}}"
+      polyline="{{polylines}}"
+      markers="{{markers}}"
+      bindmarkertap="onMarkerTap"
+      bindtap="onMapTap"
+    ></map>
+    <view class="map-legend">
+      <view class="lg-item"><view class="lg-line lg-ring"></view>{{mainLabel}}</view>
+      <view class="lg-item"><view class="lg-line lg-bj"></view>滨江衔接</view>
+      <view class="lg-item"><view class="lg-dot"></view>节点（编号＝顺序）</view>
+      <view class="lg-item" wx:if="{{poiCount}}"><view class="lg-dot lg-poi"></view>望江驿（点击查看）</view>
+    </view>
+  </view>
+
+  <!-- 列表 + 页脚 -->
+  <scroll-view scroll-y class="body" scroll-into-view="{{scrollInto}}" scroll-with-animation="{{true}}">
+    <view class="filters">
+      <view class="f-chip {{filter === 'all' ? 'on' : ''}}" data-f="all" bindtap="onFilterTap">全部 {{route.segCount}} 段</view>
+      <view class="f-chip {{filter === 'ring' ? 'on' : ''}}" data-f="ring" bindtap="onFilterTap">{{mainLabel}}</view>
+      <view class="f-chip {{filter === 'bj' ? 'on' : ''}}" data-f="bj" bindtap="onFilterTap">滨江衔接</view>
+    </view>
+
+    <view class="seg-list">
+      <view
+        wx:for="{{cards}}"
+        wx:key="seq"
+        id="seg-{{item.seq}}"
+        class="seg-card {{item.ring}} {{activeSeq === item.seq ? 'active' : ''}}"
+        hidden="{{filter !== 'all' && ((filter === 'ring') !== (item.ring === 'ring'))}}"
+        data-seq="{{item.seq}}"
+        bindtap="onSegTap"
+      >
+        <view class="seq">{{item.seq}}</view>
+        <view class="card-body">
+          <view class="card-title">
+            <text>{{item.fromName}} → {{item.toName}}</text>
+            <text wx:if="{{item.fromInterp}}" class="todo">位置待勘校</text>
+          </view>
+          <view class="meta">
+            <text class="meta-i">用时 {{item.durationText}}</text>
+            <text class="meta-i">均速 {{item.speed}} km/h</text>
+          </view>
+          <view class="chips">
+            <text class="chip">{{item.waterway}}</text>
+            <text class="chip {{item.ring === 'ring' ? 'chip-ring' : 'chip-bj'}}">{{item.ringText}}</text>
+            <text wx:for="{{item.waypoints}}" wx:for-item="wp" wx:key="*this" class="wp">{{wp}}</text>
+          </view>
+        </view>
+        <view class="km"><text class="km-num">{{item.lengthKm}}</text><text class="km-unit">km</text></view>
+      </view>
+    </view>
+
+    <view class="footer">
+      <view class="f-line">数据来源：{{route.source.gpx}}（{{route.source.trackTotalKm}} km；{{route.source.authoring || '实测勘路'}}）</view>
+      <view class="f-line">口径：{{route.officialLengthNote || '官方《浦东新区陆家嘴水环管理若干规定》水环范围＝张家浜＋三八河＋洋泾港（河道 ' + route.officialRingKm + ' km，不含滨江）'}}</view>
+      <view class="f-line">路段属性（路面/灯光/设施）待现场勘校后补充</view>
+      <view class="f-line f-dim">跑者路书 · M2 路线详情 · 生成于 {{route.generatedAt}}</view>
+    </view>
+
+    <!-- 节点便利性（已入库：nodes.json 的 access 字段，来源 data/access/<routeId>.json） -->
+    <view class="access-sec" wx:if="{{accessNodes.length}}">
+      <view class="as-title">起终点便利性</view>
+      <view class="as-item" wx:for="{{accessNodes}}" wx:key="_id">
+        <text class="as-name">{{item.name}}</text>
+        <text class="as-score s{{item.access.score}}">{{item.access.score}}分</text>
+        <text class="as-note">{{item.access.note}}</text>
+      </view>
+      <view class="as-dim">评分：3=地铁口 ｜ 2=公园大门 ｜ 1=轮渡/沿线可达；依据公开交通信息，未臆造</view>
+    </view>
+  </scroll-view>
+</view>
+<view class="loading" wx:elif="{{loading}}">加载中…</view>
+<view class="error-box" wx:else>{{error}}</view>

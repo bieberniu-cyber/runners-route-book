@@ -1,0 +1,201 @@
+[
+ {
+  "id": "poi_shuiwuqiao",
+  "name": "水舞桥",
+  "nodeFrom": "n_ljz_shuiwuqiao",
+  "themes": [
+   "夜景",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "双塔单索面斜拉桥、C 形平面、全长 227m；夜景照明四季变幻（桃夭/月白/赤金/松石），水环'点睛之笔'，2024-06 建成",
+  "source": "浦东政府网 2024-05；静安政府网 2024-05"
+ },
+ {
+  "id": "poi_pintu",
+  "name": "拼图花园",
+  "nodeFrom": "n_ljz_shuiwuqiao",
+  "nodeTo": "n_ljz_shuiwuqiao",
+  "padKm": 0.12,
+  "themes": [
+   "亲子",
+   "花季"
+  ],
+  "confidence": "approx",
+  "note": "张家浜开元曼居酒店南侧口袋公园，与水舞桥互为对景；樱花为主景树种",
+  "source": "腾讯新闻 2024-10（位置约在水舞桥对岸，待勘校）"
+ },
+ {
+  "id": "poi_yueji",
+  "name": "月季花墙",
+  "nodeFrom": "n_ljz_shuiwuqiao",
+  "nodeTo": "n_ljz_luoshanlu_sba",
+  "themes": [
+   "花季"
+  ],
+  "confidence": "verified",
+  "note": "罗山路至水舞桥段官方布置，全长约 2km（龙沙宝石、大游行等品种），浦东新区最长月季墙，4-5 月盛花期",
+  "source": "腾讯新闻 2024-10"
+ },
+ {
+  "id": "poi_jingdian",
+  "name": "京电号绿地",
+  "nodeFrom": "n_ljz_zhangyanglu",
+  "nodeTo": "n_ljz_zhangyanglu",
+  "padKm": 0.15,
+  "themes": [
+   "亲子"
+  ],
+  "confidence": "approx",
+  "note": "口袋公园，近张杨路桥；京电号蒸汽机车纪念",
+  "source": "节点备注（位置待勘校）"
+ },
+ {
+  "id": "poi_jingyu",
+  "name": "泾羽园",
+  "nodeFrom": "n_ljz_yushanlu",
+  "nodeTo": "n_ljz_yushanlu",
+  "padKm": 0.1,
+  "themes": [
+   "亲子"
+  ],
+  "confidence": "approx",
+  "note": "口袋公园，近羽山路过河点（2026-10-14 起不再单设路线节点）",
+  "source": "节点备注（位置待勘校）"
+ },
+ {
+  "id": "poi_lujiazui",
+  "name": "陆家嘴天际线（隔江）",
+  "nodeFrom": "n_ljz_binjiang_north",
+  "nodeTo": "n_ljz_lujiazui_bend",
+  "themes": [
+   "夜景",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "滨江北段隔江观陆家嘴楼群；夜间灯光与日间天际线",
+  "source": "轨迹形态（滨江北段→弯顶区间）"
+ },
+ {
+  "id": "poi_1862",
+  "name": "1862 船厂望江驿",
+  "nodeFrom": "n_ljz_dongchang_binjiang",
+  "nodeTo": "n_ljz_dongchang_binjiang",
+  "padKm": 0.3,
+  "themes": [
+   "日落",
+   "江景"
+  ],
+  "confidence": "approx",
+  "note": "老白渡滨江段西向观江点，项目记忆标注为最佳日落点",
+  "source": "项目记忆（位置待勘校）"
+ },
+ {
+  "id": "poi_binjiang_sunset",
+  "name": "东岸滨江日落段",
+  "nodeFrom": "n_ljz_lujiazui_bend",
+  "nodeTo": "n_ljz_zhangjiabang_port",
+  "themes": [
+   "日落",
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "陆家嘴弯→张家浜口，浦江东岸朝西无遮挡，日落方向",
+  "source": "轨迹形态（朝向西侧黄浦江）"
+ },
+ {
+  "id": "poi_dongfang_fudao",
+  "name": "东方路浮岛栈桥",
+  "nodeFrom": "n_ljz_dongfanglu",
+  "nodeTo": "n_ljz_dongfanglu",
+  "padKm": 0.1,
+  "themes": [
+   "地标"
+  ],
+  "confidence": "approx",
+  "note": "水环官方新建 1 座浮岛栈桥；OSM 该处 tagged cycleway，精确位置待勘校",
+  "source": "腾讯新闻 2024-10"
+ },
+ {
+  "id": "poi_jinxiufang",
+  "name": "锦绣坊（锦延路）",
+  "nodeFrom": "n_ljz_jinxiufang",
+  "themes": [
+   "补给"
+  ],
+  "confidence": "verified",
+  "note": "沿张家浜 700m 商业街区（锦延路 329 号），咖啡/补给点",
+  "source": "OSM 锦延路；用户 2026-10-13 补充"
+ },
+ {
+  "id": "poi_kejiguan",
+  "name": "上海科技馆",
+  "nodeFrom": "n_ljz_kejiguan",
+  "themes": [
+   "亲子",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "世纪大道 2000 号；与步道同岸（北岸），园区退界约 197m",
+  "source": "OSM"
+ },
+ {
+  "id": "poi_mijing",
+  "name": "秘境花园",
+  "nodeFrom": "n_ljz_kejiguan",
+  "nodeTo": "n_ljz_kejiguan",
+  "padKm": 0.12,
+  "themes": [
+   "亲子"
+  ],
+  "confidence": "verified",
+  "note": "科技馆南侧亲子/科普口袋花园，水环官方建设成效点位",
+  "source": "腾讯新闻 2024-10"
+ },
+ {
+  "id": "poi_centurypark",
+  "name": "世纪公园",
+  "nodeFrom": "n_ljz_centurypark2",
+  "themes": [
+   "亲子",
+   "地标"
+  ],
+  "confidence": "verified",
+  "note": "城市公园；二号门（花木路）为实测起点；热门出发点",
+  "source": "OSM；用户 2026-10-13 确认"
+ },
+ {
+  "id": "poi_zhangjiabang_port",
+  "name": "黄浦江·张家浜口",
+  "nodeFrom": "n_ljz_zhangjiabang_port",
+  "themes": [
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "官方水环终点，两江交汇视野",
+  "source": "新华社走向描述"
+ },
+ {
+  "id": "poi_yangjing_port",
+  "name": "黄浦江·洋泾港口",
+  "nodeFrom": "n_ljz_yangjing_port",
+  "themes": [
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "官方水环起点",
+  "source": "新华社走向描述"
+ },
+ {
+  "id": "poi_minsheng",
+  "name": "民生路渡口",
+  "nodeFrom": "n_ljz_minsheng_ferry",
+  "themes": [
+   "轮渡",
+   "江景"
+  ],
+  "confidence": "verified",
+  "note": "黄浦江民生路渡口（Photon 确认 ferry_terminal）",
+  "source": "OSM ferry_terminal"
+ }
+]

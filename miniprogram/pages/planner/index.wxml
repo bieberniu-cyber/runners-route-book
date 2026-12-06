@@ -1,0 +1,139 @@
+<!--pages/planner/index.wxml — 规划器：目标距离 + 主题寻踪 → 候选路线-->
+<!-- 注意：loading 不参与整页 wx:if（旧版 loading:true 会让整个表单连按钮一起消失，
+     云查询挂起时用户看到的就是"点生成没反应"）；loading 只作为按钮文案/禁用态 -->
+<view class="page" wx:if="{{ready}}">
+  <!-- 收藏入口 -->
+  <view class="fav-bar" wx:if="{{favCount}}" bindtap="onFavOpen">
+    <text class="fav-star">★</text> 我的收藏（{{favCount}}）<text class="fav-arrow">{{favOpen ? '▲' : '▼'}}</text>
+  </view>
+  <view class="panel fav-panel" wx:if="{{favOpen}}">
+    <view class="fav-item" wx:for="{{favorites}}" wx:key="savedAt">
+      <view class="fi-main" data-seq="{{index}}" bindtap="onFavRun">
+        <view class="fi-line">
+          <text class="fi-kind">{{item.kindText}}</text>
+          <text class="fi-km">{{item.effKm}}km</text>
+          <text class="fi-route">{{item.routeName}}</text>
+        </view>
+        <view class="fi-path">{{item.pathText}}</view>
+      </view>
+      <view class="fi-del" catchtap="onFavDel" data-seq="{{index}}">✕</view>
+    </view>
+  </view>
+
+  <!-- 输入区 -->
+  <view class="panel">
+    <view class="p-title">今天想跑多远？</view>
+    <view class="target-row">
+      <view class="t-btn" bindtap="onTargetMinus">−</view>
+      <input class="t-input" type="digit" value="{{target}}" bindblur="onTargetInput" />
+      <view class="t-unit">km</view>
+      <view class="t-btn" bindtap="onTargetPlus">＋</view>
+    </view>
+    <view class="quick-row">
+      <view
+        wx:for="{{quickKm}}"
+        wx:key="*this"
+        class="q-chip {{target === item ? 'on' : ''}}"
+        data-km="{{item}}"
+        bindtap="onQuickTap"
+      >{{item}}km</view>
+    </view>
+    <view class="p-label">环线全长 {{ringTotal}}km · 容忍 ±{{tol}}km · 配速</view>
+    <view class="pace-row">
+      <view
+        wx:for="{{paces}}"
+        wx:key="label"
+        class="p-chip {{paceIdx === index ? 'on' : ''}}"
+        data-i="{{index}}"
+        bindtap="onPaceTap"
+      >{{item.label}}/km</view>
+    </view>
+  </view>
+
+  <!-- 主题区 -->
+  <view class="panel">
+    <view class="p-title">想途经什么？（可多选）</view>
+    <view class="theme-grid">
+      <view
+        wx:for="{{themes}}"
+        wx:key="*this"
+        class="th-chip {{selThemes.indexOf(item) >= 0 ? 'on' : ''}}"
+        data-t="{{item}}"
+        bindtap="onThemeTap"
+      >{{item}}</view>
+    </view>
+    <view class="p-label" wx:if="{{selThemes.length}}">{{selThemes.length}} 个主题已选 · 途经点将按里程排序展示</view>
+    <view class="p-label" wx:else>不选则按距离匹配度＋便利性＋亮点推荐</view>
+  </view>
+
+  <!-- 起点限定（可选） -->
+  <view class="panel">
+    <view class="p-title">从哪出发？（可选）</view>
+    <view class="start-row">
+      <input class="start-input" placeholder="如：世纪公园 / 芳甸路（留空=不限）" value="{{startName}}" bindinput="onStartInput" />
+      <view class="loc-btn {{locating ? 'busy' : ''}}" catchtap="onLocate">{{locating ? '选点中…' : '📍 地图选点'}}</view>
+    </view>
+  </view>
+
+  <view class="gen-btn {{loading ? 'busy' : ''}}" bindtap="onGenerate">{{loading ? '规划中…' : '生成候选路线'}}</view>
+
+  <!-- 结果区 -->
+  <view class="results" wx:if="{{results && results.candidates.length}}">
+    <view class="r-title">候选路线（{{results.candidates.length}}）</view>
+    <view
+      wx:for="{{results.candidates}}"
+      wx:key="index"
+      class="cand {{previewSeq === index ? 'open' : ''}}"
+      data-seq="{{index}}"
+      bindtap="onCandidateTap"
+    >
+      <view class="c-head">
+        <view class="c-idx">{{index + 1}}</view>
+        <view class="c-main">
+          <view class="c-line">
+            <text class="c-kind">{{kindLabel(item.kind)}}</text>
+            <text class="c-km">{{item.effKm}}km</text>
+            <text class="c-diff">偏差{{item.diffKm > 0 ? '+' : ''}}{{item.diffKm}}</text>
+            <text class="c-time">{{item.estTime}}</text>
+          </view>
+          <view class="c-path">{{item.fromName}} → {{item.toName}}{{item.kind === 'outback' ? ' → ' + item.fromName : ''}}</view>
+        </view>
+        <view class="c-cov" wx:if="{{item.themeCoverage !== null}}">主题{{item.themeCoverage * 100}}%</view>
+      </view>
+      <view class="c-themes" wx:if="{{item.themeHits.length}}">
+        <view class="ct-label">途经</view>
+        <view class="ct-list">
+          <text wx:for="{{item.themeHits}}" wx:for-item="h" wx:key="name" class="ct-item {{h.confidence === 'approx' ? 'ct-approx' : ''}}">
+            {{h.name}}{{h.confidence === 'approx' ? '（位置约）' : ''}}{{index < item.themeHits.length - 1 ? ' →' : ''}}
+          </text>
+        </view>
+      </view>
+      <view class="c-note">{{item.accessNote}}</view>
+      <!-- 展开区：地图预览 + 操作 -->
+      <view class="c-preview" wx:if="{{previewSeq === index}}">
+        <map
+          class="pv-map"
+          latitude="{{31.235}}"
+          longitude="{{121.530}}"
+          scale="11"
+          polyline="{{previewPolylines}}"
+          markers="{{previewMarkers}}"
+        ></map>
+        <view class="pv-hint">灰色=全线 · 红色=本候选弧段</view>
+        <view class="c-actions">
+          <view class="ca-btn" catchtap="onFavToggle" data-seq="{{index}}">★ 收藏</view>
+          <view class="ca-btn" catchtap="onExportGpx" data-seq="{{index}}">⤓ 导出 GPX</view>
+          <button class="ca-btn ca-share" open-type="share">↗ 分享</button>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty" wx:elif="{{results && !results.candidates.length}}">
+    该距离下没有合适候选——试试调整公里数或取消主题筛选
+  </view>
+
+  <view class="foot-dim">规划引擎移植自 tools/route_planner.py · POI 位置分明确/待勘校两档</view>
+</view>
+<view class="loading" wx:if="{{!ready && !error}}">路线数据加载中…</view>
+<view class="error-box" wx:elif="{{error}}">{{error}}</view>

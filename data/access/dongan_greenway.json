@@ -1,0 +1,50 @@
+{
+ "_comment": "同 ljz_water_ring；东岸绿道各轮渡站 2 元可下岸，按公开轮渡信息记 1 分；地铁信息未核实不记",
+ "routeId": "dongan_greenway",
+ "default": {
+  "score": 1,
+  "note": "沿线站点"
+ },
+ "nodes": {
+  "n_dg_yangpubridge": {
+   "score": 2,
+   "note": "杨浦大桥（起点；桥西 12 号线爱国路站方向，待勘校）"
+  },
+  "n_dg_minsheng": {
+   "score": 1,
+   "note": "民生路渡口（轮渡）"
+  },
+  "n_dg_yuanshenlu": {
+   "score": 3,
+   "note": "14 号线源深路站（沿源深路约 880m，腾讯 POI 2026-10-15）"
+  },
+  "n_dg_puminglu": {
+   "score": 2,
+   "note": "浦明路沿江公交走廊（待核线路）"
+  },
+  "n_dg_qiantandadao": {
+   "score": 2,
+   "note": "前滩大道滨江主入口（公交/打车可达）"
+  },
+  "n_dg_qichangzhan": {
+   "score": 1,
+   "note": "其昌栈渡口（轮渡）"
+  },
+  "n_dg_dongchanglu": {
+   "score": 1,
+   "note": "东昌路渡口（轮渡）"
+  },
+  "n_dg_yangjiadu": {
+   "score": 1,
+   "note": "杨家渡渡口（轮渡）"
+  },
+  "n_dg_tangqiao": {
+   "score": 1,
+   "note": "塘桥渡口（轮渡）"
+  },
+  "n_dg_nanmatou": {
+   "score": 1,
+   "note": "南码头渡口（轮渡）"
+  }
+ }
+}
