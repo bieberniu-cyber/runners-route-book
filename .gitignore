@@ -35,3 +35,10 @@ tmp_*
 .wbapp_*.genie
 .DS_Store
 Thumbs.db
+
+# ---- 抓取失败残留 / 调试产物 ----
+data_raw_tmp*.json
+valhalla_test.json
+
+# ---- 原型页面不计入语言统计 ----
+prototypes/*.html linguist-detectable=false
